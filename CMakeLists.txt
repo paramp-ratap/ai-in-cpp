@@ -1,0 +1,11 @@
+cmake_minimum_required(VERSION 3.16)
+project(gpt3_cpp LANGUAGES CXX)
+
+add_executable(gpt3 src/main.cpp src/gpt.cpp src/tokenizer.cpp)
+target_compile_features(gpt3 PRIVATE cxx_std_20)
+set_target_properties(gpt3 PROPERTIES CXX_EXTENSIONS OFF)
+if(MSVC)
+    target_compile_options(gpt3 PRIVATE /W4)
+else()
+    target_compile_options(gpt3 PRIVATE -Wall -Wextra -Wpedantic)
+endif()

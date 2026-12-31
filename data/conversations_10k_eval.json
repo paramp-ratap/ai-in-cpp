@@ -1,0 +1,638 @@
+[
+  {
+    "kind": "memory",
+    "messages": [
+      "My folder is pink.",
+      "It's orange now.",
+      "Which color now?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Orange."
+    ]
+  },
+  {
+    "kind": "memory",
+    "messages": [
+      "I chose a red hat.",
+      "I meant orange.",
+      "What was the first color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Red."
+    ]
+  },
+  {
+    "kind": "memory",
+    "messages": [
+      "My scarf is blue.",
+      "It's purple now.",
+      "Which color now?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Purple."
+    ]
+  },
+  {
+    "kind": "memory",
+    "messages": [
+      "My chair is red.",
+      "It's blue now.",
+      "Which color now?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Blue."
+    ]
+  },
+  {
+    "kind": "memory",
+    "messages": [
+      "I chose a red bag.",
+      "I meant pink.",
+      "Which color now?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Pink."
+    ]
+  },
+  {
+    "kind": "memory",
+    "messages": [
+      "The bag is yellow.",
+      "Change it to orange.",
+      "Which color now?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Orange."
+    ]
+  },
+  {
+    "kind": "memory",
+    "messages": [
+      "My cup is orange.",
+      "It's green now.",
+      "Which color now?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Green."
+    ]
+  },
+  {
+    "kind": "memory",
+    "messages": [
+      "I chose a gray hat.",
+      "I meant green.",
+      "Which color now?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Green."
+    ]
+  },
+  {
+    "kind": "memory",
+    "messages": [
+      "I chose a pink box.",
+      "I meant yellow.",
+      "Which color now?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Yellow."
+    ]
+  },
+  {
+    "kind": "memory",
+    "messages": [
+      "My bottle is gray.",
+      "It's red now.",
+      "What was the first color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Gray."
+    ]
+  },
+  {
+    "kind": "memory",
+    "messages": [
+      "My hat is purple.",
+      "It's black now.",
+      "Which color now?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Black."
+    ]
+  },
+  {
+    "kind": "memory",
+    "messages": [
+      "My folder is red.",
+      "It's gray now.",
+      "Which color now?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Gray."
+    ]
+  },
+  {
+    "kind": "planning",
+    "messages": [
+      "Help me use 6 minutes to organize my desk.",
+      "Give me one small step."
+    ],
+    "expected": [
+      "Sort things into a few groups.",
+      "Put pens and loose paper in separate piles."
+    ]
+  },
+  {
+    "kind": "planning",
+    "messages": [
+      "I want to learn basic coding and have 14 minutes."
+    ],
+    "expected": [
+      "Start with a tiny program."
+    ]
+  },
+  {
+    "kind": "planning",
+    "messages": [
+      "I want to build a new habit and have 5 minutes."
+    ],
+    "expected": [
+      "Start with a small action you can repeat."
+    ]
+  },
+  {
+    "kind": "planning",
+    "messages": [
+      "Help me use 18 minutes to write a thank-you note."
+    ],
+    "expected": [
+      "Keep it brief and specific."
+    ]
+  },
+  {
+    "kind": "planning",
+    "messages": [
+      "Can I plan a picnic in 16 minutes?",
+      "What can I try first?"
+    ],
+    "expected": [
+      "Choose a place and make a short list.",
+      "Pick a park and list what each person will bring."
+    ]
+  },
+  {
+    "kind": "planning",
+    "messages": [
+      "I have 9 minutes to sketch more often. Any tips?",
+      "How long should I begin with?"
+    ],
+    "expected": [
+      "Try a short sketch each day.",
+      "Try 5 minutes first."
+    ]
+  },
+  {
+    "kind": "planning",
+    "messages": [
+      "I have 19 minutes to learn basic coding. Any tips?"
+    ],
+    "expected": [
+      "Start with a tiny program."
+    ]
+  },
+  {
+    "kind": "planning",
+    "messages": [
+      "Can I make a shopping list in 11 minutes?",
+      "How long should I begin with?"
+    ],
+    "expected": [
+      "Group items by type.",
+      "Try 5 minutes first."
+    ]
+  },
+  {
+    "kind": "planning",
+    "messages": [
+      "I have 14 minutes to write a thank-you note. Any tips?",
+      "Give me one small step."
+    ],
+    "expected": [
+      "Keep it brief and specific.",
+      "Name what they did and why you appreciated it."
+    ]
+  },
+  {
+    "kind": "planning",
+    "messages": [
+      "I want to plan my week and have 5 minutes."
+    ],
+    "expected": [
+      "List the things that have a deadline."
+    ]
+  },
+  {
+    "kind": "planning",
+    "messages": [
+      "Can I practice reading in 5 minutes?",
+      "Where should I start?"
+    ],
+    "expected": [
+      "Read a little at a time.",
+      "Read one page and summarize it in a sentence."
+    ]
+  },
+  {
+    "kind": "planning",
+    "messages": [
+      "Can I plan my week in 7 minutes?",
+      "What can I try first?"
+    ],
+    "expected": [
+      "List the things that have a deadline.",
+      "Put the earliest deadline on your calendar first."
+    ]
+  },
+  {
+    "kind": "social",
+    "messages": [
+      "Ask Max to join a picnic on Saturday."
+    ],
+    "expected": [
+      "Hi Max, want to join a picnic on Saturday?"
+    ]
+  },
+  {
+    "kind": "social",
+    "messages": [
+      "Ask Kai to join a movie night on Tuesday.",
+      "Which day is it on?"
+    ],
+    "expected": [
+      "Hi Kai, want to join a movie night on Tuesday?",
+      "It is on Tuesday."
+    ]
+  },
+  {
+    "kind": "social",
+    "messages": [
+      "Ask Kai to join a short practice on Monday."
+    ],
+    "expected": [
+      "Hi Kai, want to join a short practice on Monday?"
+    ]
+  },
+  {
+    "kind": "social",
+    "messages": [
+      "Ask Ana to join a short practice on Friday."
+    ],
+    "expected": [
+      "Hi Ana, want to join a short practice on Friday?"
+    ]
+  },
+  {
+    "kind": "social",
+    "messages": [
+      "Ask Ana to join a drawing session on Friday.",
+      "Which day is it on?"
+    ],
+    "expected": [
+      "Hi Ana, want to join a drawing session on Friday?",
+      "It is on Friday."
+    ]
+  },
+  {
+    "kind": "social",
+    "messages": [
+      "Ask Zoe to join a picnic on Monday.",
+      "Which day is it on?"
+    ],
+    "expected": [
+      "Hi Zoe, want to join a picnic on Monday?",
+      "It is on Monday."
+    ]
+  },
+  {
+    "kind": "social",
+    "messages": [
+      "Ask Zoe to join a game night on Friday."
+    ],
+    "expected": [
+      "Hi Zoe, want to join a game night on Friday?"
+    ]
+  },
+  {
+    "kind": "social",
+    "messages": [
+      "Help me thank Mia for checking my work."
+    ],
+    "expected": [
+      "Thanks for checking my work, Mia. I appreciate it."
+    ]
+  },
+  {
+    "kind": "social",
+    "messages": [
+      "Ask Leo to join a short practice on Sunday.",
+      "Which day is it on?"
+    ],
+    "expected": [
+      "Hi Leo, want to join a short practice on Sunday?",
+      "It is on Sunday."
+    ]
+  },
+  {
+    "kind": "social",
+    "messages": [
+      "Ask Ira to join a short practice on Sunday."
+    ],
+    "expected": [
+      "Hi Ira, want to join a short practice on Sunday?"
+    ]
+  },
+  {
+    "kind": "social",
+    "messages": [
+      "I want to thank Max for lending me a book. What can I say?"
+    ],
+    "expected": [
+      "Thanks for lending me a book, Max. I appreciate it."
+    ]
+  },
+  {
+    "kind": "social",
+    "messages": [
+      "Ask Ana to join a short practice on Monday."
+    ],
+    "expected": [
+      "Hi Ana, want to join a short practice on Monday?"
+    ]
+  },
+  {
+    "kind": "study",
+    "messages": [
+      "I'm studying conduction. Help?"
+    ],
+    "expected": [
+      "Thermal conduction transfers energy through direct contact."
+    ]
+  },
+  {
+    "kind": "study",
+    "messages": [
+      "I need to explain frequency.",
+      "Give a real example."
+    ],
+    "expected": [
+      "Frequency is the number of cycles per unit of time.",
+      "A higher sound frequency gives a higher pitch."
+    ]
+  },
+  {
+    "kind": "study",
+    "messages": [
+      "Teach me about a producer.",
+      "What is a simple example?"
+    ],
+    "expected": [
+      "A producer makes its own food.",
+      "Grass is a producer in a food chain."
+    ]
+  },
+  {
+    "kind": "study",
+    "messages": [
+      "I'm studying a compound. Help?",
+      "Name one example."
+    ],
+    "expected": [
+      "A compound contains two or more elements chemically combined.",
+      "Water is a compound of hydrogen and oxygen."
+    ]
+  },
+  {
+    "kind": "study",
+    "messages": [
+      "How would you explain density?"
+    ],
+    "expected": [
+      "Density is mass per unit volume."
+    ]
+  },
+  {
+    "kind": "study",
+    "messages": [
+      "Teach me about a solution.",
+      "Name one example."
+    ],
+    "expected": [
+      "A solution is a mixture that is uniform throughout.",
+      "Salt dissolved in water forms a solution."
+    ]
+  },
+  {
+    "kind": "study",
+    "messages": [
+      "Remind me what a mixture means.",
+      "Give a real example."
+    ],
+    "expected": [
+      "A mixture is a physical combination of substances.",
+      "Sand and salt can form a mixture."
+    ]
+  },
+  {
+    "kind": "study",
+    "messages": [
+      "I'm studying a mixture. Help?"
+    ],
+    "expected": [
+      "A mixture is a physical combination of substances."
+    ]
+  },
+  {
+    "kind": "study",
+    "messages": [
+      "Teach me about perimeter.",
+      "What is a simple example?"
+    ],
+    "expected": [
+      "Perimeter is the distance around a shape.",
+      "A square with sides of three centimeters has perimeter twelve centimeters."
+    ]
+  },
+  {
+    "kind": "study",
+    "messages": [
+      "I'm studying potential energy. Help?"
+    ],
+    "expected": [
+      "Potential energy depends on position or arrangement."
+    ]
+  },
+  {
+    "kind": "study",
+    "messages": [
+      "Remind me what radiation means.",
+      "What is a simple example?"
+    ],
+    "expected": [
+      "Thermal radiation transfers energy by electromagnetic waves.",
+      "Sunlight warms Earth through space."
+    ]
+  },
+  {
+    "kind": "study",
+    "messages": [
+      "How would you explain conduction?",
+      "What is a simple example?"
+    ],
+    "expected": [
+      "Thermal conduction transfers energy through direct contact.",
+      "A spoon gets warm in hot soup."
+    ]
+  },
+  {
+    "kind": "numbers",
+    "messages": [
+      "Each of 10 bags holds 9 pens. How many are there?",
+      "Remove one bag. How many now?"
+    ],
+    "expected": [
+      "90",
+      "81"
+    ]
+  },
+  {
+    "kind": "numbers",
+    "messages": [
+      "I packed 2 stickers. I added 7 more. How many now?",
+      "I took out 7. How many now?"
+    ],
+    "expected": [
+      "9",
+      "2"
+    ]
+  },
+  {
+    "kind": "numbers",
+    "messages": [
+      "Split 21 oranges among 7 people. How many each?"
+    ],
+    "expected": [
+      "3"
+    ]
+  },
+  {
+    "kind": "numbers",
+    "messages": [
+      "Split 50 pens among 10 people. How many each?"
+    ],
+    "expected": [
+      "5"
+    ]
+  },
+  {
+    "kind": "numbers",
+    "messages": [
+      "I packed 11 apples. I added 5 more. How many now?",
+      "I took out 5. How many now?"
+    ],
+    "expected": [
+      "16",
+      "11"
+    ]
+  },
+  {
+    "kind": "numbers",
+    "messages": [
+      "Each of 11 bags holds 6 pens. How many are there?"
+    ],
+    "expected": [
+      "66"
+    ]
+  },
+  {
+    "kind": "numbers",
+    "messages": [
+      "Split 28 oranges among 4 people. How many each?"
+    ],
+    "expected": [
+      "7"
+    ]
+  },
+  {
+    "kind": "numbers",
+    "messages": [
+      "Split 40 pens among 8 people. How many each?"
+    ],
+    "expected": [
+      "5"
+    ]
+  },
+  {
+    "kind": "numbers",
+    "messages": [
+      "Each of 11 bags holds 3 oranges. How many are there?",
+      "Remove one bag. How many now?"
+    ],
+    "expected": [
+      "33",
+      "30"
+    ]
+  },
+  {
+    "kind": "numbers",
+    "messages": [
+      "I packed 4 stickers. I added 2 more. How many now?"
+    ],
+    "expected": [
+      "6"
+    ]
+  },
+  {
+    "kind": "numbers",
+    "messages": [
+      "I packed 3 pens. I added 5 more. How many now?",
+      "I took out 5. How many now?"
+    ],
+    "expected": [
+      "8",
+      "3"
+    ]
+  },
+  {
+    "kind": "numbers",
+    "messages": [
+      "Split 10 pens among 5 people. How many each?"
+    ],
+    "expected": [
+      "2"
+    ]
+  }
+]

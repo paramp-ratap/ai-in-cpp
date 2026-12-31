@@ -1,0 +1,8 @@
+/build/
+*.gptcpp
+!/models/synthetic-chat.gptcpp
+!/models/math-chat.gptcpp
+!/models/expanded-chat.gptcpp
+!/models/arithmetic-replay-chat.gptcpp
+__pycache__/
+/r50k_base.tiktoken

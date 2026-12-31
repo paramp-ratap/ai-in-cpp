@@ -1,0 +1,6122 @@
+[
+  {
+    "kind": "addition",
+    "messages": [
+      "Compute 61 plus 23"
+    ],
+    "expected": [
+      "84"
+    ]
+  },
+  {
+    "kind": "addition",
+    "messages": [
+      "Compute 30 plus 18"
+    ],
+    "expected": [
+      "48"
+    ]
+  },
+  {
+    "kind": "addition",
+    "messages": [
+      "Compute 26 plus 12"
+    ],
+    "expected": [
+      "38"
+    ]
+  },
+  {
+    "kind": "addition",
+    "messages": [
+      "Compute 30 plus 31"
+    ],
+    "expected": [
+      "61"
+    ]
+  },
+  {
+    "kind": "addition",
+    "messages": [
+      "Compute 36 plus 10"
+    ],
+    "expected": [
+      "46"
+    ]
+  },
+  {
+    "kind": "addition",
+    "messages": [
+      "Compute 0 plus 38"
+    ],
+    "expected": [
+      "38"
+    ]
+  },
+  {
+    "kind": "addition",
+    "messages": [
+      "Compute 44 plus 18"
+    ],
+    "expected": [
+      "62"
+    ]
+  },
+  {
+    "kind": "addition",
+    "messages": [
+      "Compute 35 plus 16"
+    ],
+    "expected": [
+      "51"
+    ]
+  },
+  {
+    "kind": "addition",
+    "messages": [
+      "Compute 21 plus 21"
+    ],
+    "expected": [
+      "42"
+    ]
+  },
+  {
+    "kind": "addition",
+    "messages": [
+      "Compute 87 plus 26"
+    ],
+    "expected": [
+      "113"
+    ]
+  },
+  {
+    "kind": "addition",
+    "messages": [
+      "Compute 52 plus 19"
+    ],
+    "expected": [
+      "71"
+    ]
+  },
+  {
+    "kind": "addition",
+    "messages": [
+      "Compute 39 plus 6"
+    ],
+    "expected": [
+      "45"
+    ]
+  },
+  {
+    "kind": "addition",
+    "messages": [
+      "Compute 46 plus 8"
+    ],
+    "expected": [
+      "54"
+    ]
+  },
+  {
+    "kind": "addition",
+    "messages": [
+      "Compute 76 plus 5"
+    ],
+    "expected": [
+      "81"
+    ]
+  },
+  {
+    "kind": "addition",
+    "messages": [
+      "Compute 21 plus 51"
+    ],
+    "expected": [
+      "72"
+    ]
+  },
+  {
+    "kind": "addition",
+    "messages": [
+      "Compute 2 plus 97"
+    ],
+    "expected": [
+      "99"
+    ]
+  },
+  {
+    "kind": "addition",
+    "messages": [
+      "Compute 69 plus 19"
+    ],
+    "expected": [
+      "88"
+    ]
+  },
+  {
+    "kind": "addition",
+    "messages": [
+      "Compute 35 plus 91"
+    ],
+    "expected": [
+      "126"
+    ]
+  },
+  {
+    "kind": "addition",
+    "messages": [
+      "Compute 90 plus 34"
+    ],
+    "expected": [
+      "124"
+    ]
+  },
+  {
+    "kind": "addition",
+    "messages": [
+      "Compute 16 plus 44"
+    ],
+    "expected": [
+      "60"
+    ]
+  },
+  {
+    "kind": "addition",
+    "messages": [
+      "Compute 24 plus 16"
+    ],
+    "expected": [
+      "40"
+    ]
+  },
+  {
+    "kind": "addition",
+    "messages": [
+      "Compute 55 plus 69"
+    ],
+    "expected": [
+      "124"
+    ]
+  },
+  {
+    "kind": "addition",
+    "messages": [
+      "Compute 23 plus 95"
+    ],
+    "expected": [
+      "118"
+    ]
+  },
+  {
+    "kind": "addition",
+    "messages": [
+      "Compute 66 plus 35"
+    ],
+    "expected": [
+      "101"
+    ]
+  },
+  {
+    "kind": "nonnegative subtraction",
+    "messages": [
+      "Compute 91 minus 49"
+    ],
+    "expected": [
+      "42"
+    ]
+  },
+  {
+    "kind": "nonnegative subtraction",
+    "messages": [
+      "Compute 21 minus 10"
+    ],
+    "expected": [
+      "11"
+    ]
+  },
+  {
+    "kind": "nonnegative subtraction",
+    "messages": [
+      "Compute 79 minus 72"
+    ],
+    "expected": [
+      "7"
+    ]
+  },
+  {
+    "kind": "nonnegative subtraction",
+    "messages": [
+      "Compute 98 minus 66"
+    ],
+    "expected": [
+      "32"
+    ]
+  },
+  {
+    "kind": "nonnegative subtraction",
+    "messages": [
+      "Compute 66 minus 25"
+    ],
+    "expected": [
+      "41"
+    ]
+  },
+  {
+    "kind": "nonnegative subtraction",
+    "messages": [
+      "Compute 95 minus 35"
+    ],
+    "expected": [
+      "60"
+    ]
+  },
+  {
+    "kind": "nonnegative subtraction",
+    "messages": [
+      "Compute 71 minus 67"
+    ],
+    "expected": [
+      "4"
+    ]
+  },
+  {
+    "kind": "nonnegative subtraction",
+    "messages": [
+      "Compute 97 minus 20"
+    ],
+    "expected": [
+      "77"
+    ]
+  },
+  {
+    "kind": "nonnegative subtraction",
+    "messages": [
+      "Compute 36 minus 6"
+    ],
+    "expected": [
+      "30"
+    ]
+  },
+  {
+    "kind": "nonnegative subtraction",
+    "messages": [
+      "Compute 33 minus 31"
+    ],
+    "expected": [
+      "2"
+    ]
+  },
+  {
+    "kind": "nonnegative subtraction",
+    "messages": [
+      "Compute 29 minus 10"
+    ],
+    "expected": [
+      "19"
+    ]
+  },
+  {
+    "kind": "nonnegative subtraction",
+    "messages": [
+      "Compute 76 minus 2"
+    ],
+    "expected": [
+      "74"
+    ]
+  },
+  {
+    "kind": "nonnegative subtraction",
+    "messages": [
+      "Compute 97 minus 64"
+    ],
+    "expected": [
+      "33"
+    ]
+  },
+  {
+    "kind": "nonnegative subtraction",
+    "messages": [
+      "Compute 85 minus 59"
+    ],
+    "expected": [
+      "26"
+    ]
+  },
+  {
+    "kind": "nonnegative subtraction",
+    "messages": [
+      "Compute 10 minus 3"
+    ],
+    "expected": [
+      "7"
+    ]
+  },
+  {
+    "kind": "nonnegative subtraction",
+    "messages": [
+      "Compute 87 minus 1"
+    ],
+    "expected": [
+      "86"
+    ]
+  },
+  {
+    "kind": "nonnegative subtraction",
+    "messages": [
+      "Compute 81 minus 44"
+    ],
+    "expected": [
+      "37"
+    ]
+  },
+  {
+    "kind": "nonnegative subtraction",
+    "messages": [
+      "Compute 57 minus 44"
+    ],
+    "expected": [
+      "13"
+    ]
+  },
+  {
+    "kind": "nonnegative subtraction",
+    "messages": [
+      "Compute 85 minus 4"
+    ],
+    "expected": [
+      "81"
+    ]
+  },
+  {
+    "kind": "nonnegative subtraction",
+    "messages": [
+      "Compute 15 minus 15"
+    ],
+    "expected": [
+      "0"
+    ]
+  },
+  {
+    "kind": "nonnegative subtraction",
+    "messages": [
+      "Compute 96 minus 59"
+    ],
+    "expected": [
+      "37"
+    ]
+  },
+  {
+    "kind": "nonnegative subtraction",
+    "messages": [
+      "Compute 65 minus 44"
+    ],
+    "expected": [
+      "21"
+    ]
+  },
+  {
+    "kind": "nonnegative subtraction",
+    "messages": [
+      "Compute 57 minus 38"
+    ],
+    "expected": [
+      "19"
+    ]
+  },
+  {
+    "kind": "nonnegative subtraction",
+    "messages": [
+      "Compute 57 minus 12"
+    ],
+    "expected": [
+      "45"
+    ]
+  },
+  {
+    "kind": "negative subtraction",
+    "messages": [
+      "Compute 47 minus 98"
+    ],
+    "expected": [
+      "-51"
+    ]
+  },
+  {
+    "kind": "negative subtraction",
+    "messages": [
+      "Compute 8 minus 35"
+    ],
+    "expected": [
+      "-27"
+    ]
+  },
+  {
+    "kind": "negative subtraction",
+    "messages": [
+      "Compute 19 minus 30"
+    ],
+    "expected": [
+      "-11"
+    ]
+  },
+  {
+    "kind": "negative subtraction",
+    "messages": [
+      "Compute 7 minus 66"
+    ],
+    "expected": [
+      "-59"
+    ]
+  },
+  {
+    "kind": "negative subtraction",
+    "messages": [
+      "Compute 26 minus 93"
+    ],
+    "expected": [
+      "-67"
+    ]
+  },
+  {
+    "kind": "negative subtraction",
+    "messages": [
+      "Compute 39 minus 67"
+    ],
+    "expected": [
+      "-28"
+    ]
+  },
+  {
+    "kind": "negative subtraction",
+    "messages": [
+      "Compute 16 minus 86"
+    ],
+    "expected": [
+      "-70"
+    ]
+  },
+  {
+    "kind": "negative subtraction",
+    "messages": [
+      "Compute 54 minus 72"
+    ],
+    "expected": [
+      "-18"
+    ]
+  },
+  {
+    "kind": "negative subtraction",
+    "messages": [
+      "Compute 20 minus 73"
+    ],
+    "expected": [
+      "-53"
+    ]
+  },
+  {
+    "kind": "negative subtraction",
+    "messages": [
+      "Compute 29 minus 61"
+    ],
+    "expected": [
+      "-32"
+    ]
+  },
+  {
+    "kind": "negative subtraction",
+    "messages": [
+      "Compute 19 minus 56"
+    ],
+    "expected": [
+      "-37"
+    ]
+  },
+  {
+    "kind": "negative subtraction",
+    "messages": [
+      "Compute 40 minus 80"
+    ],
+    "expected": [
+      "-40"
+    ]
+  },
+  {
+    "kind": "negative subtraction",
+    "messages": [
+      "Compute 24 minus 53"
+    ],
+    "expected": [
+      "-29"
+    ]
+  },
+  {
+    "kind": "negative subtraction",
+    "messages": [
+      "Compute 19 minus 20"
+    ],
+    "expected": [
+      "-1"
+    ]
+  },
+  {
+    "kind": "negative subtraction",
+    "messages": [
+      "Compute 51 minus 79"
+    ],
+    "expected": [
+      "-28"
+    ]
+  },
+  {
+    "kind": "negative subtraction",
+    "messages": [
+      "Compute 14 minus 97"
+    ],
+    "expected": [
+      "-83"
+    ]
+  },
+  {
+    "kind": "negative subtraction",
+    "messages": [
+      "Compute 67 minus 72"
+    ],
+    "expected": [
+      "-5"
+    ]
+  },
+  {
+    "kind": "negative subtraction",
+    "messages": [
+      "Compute 32 minus 76"
+    ],
+    "expected": [
+      "-44"
+    ]
+  },
+  {
+    "kind": "negative subtraction",
+    "messages": [
+      "Compute 7 minus 38"
+    ],
+    "expected": [
+      "-31"
+    ]
+  },
+  {
+    "kind": "negative subtraction",
+    "messages": [
+      "Compute 31 minus 70"
+    ],
+    "expected": [
+      "-39"
+    ]
+  },
+  {
+    "kind": "negative subtraction",
+    "messages": [
+      "Compute 59 minus 93"
+    ],
+    "expected": [
+      "-34"
+    ]
+  },
+  {
+    "kind": "negative subtraction",
+    "messages": [
+      "Compute 49 minus 64"
+    ],
+    "expected": [
+      "-15"
+    ]
+  },
+  {
+    "kind": "negative subtraction",
+    "messages": [
+      "Compute 35 minus 53"
+    ],
+    "expected": [
+      "-18"
+    ]
+  },
+  {
+    "kind": "negative subtraction",
+    "messages": [
+      "Compute 19 minus 53"
+    ],
+    "expected": [
+      "-34"
+    ]
+  },
+  {
+    "kind": "multiplication",
+    "messages": [
+      "Compute 21 times 6"
+    ],
+    "expected": [
+      "126"
+    ]
+  },
+  {
+    "kind": "multiplication",
+    "messages": [
+      "Compute 38 times 10"
+    ],
+    "expected": [
+      "380"
+    ]
+  },
+  {
+    "kind": "multiplication",
+    "messages": [
+      "Compute 13 times 11"
+    ],
+    "expected": [
+      "143"
+    ]
+  },
+  {
+    "kind": "multiplication",
+    "messages": [
+      "Compute 33 times 15"
+    ],
+    "expected": [
+      "495"
+    ]
+  },
+  {
+    "kind": "multiplication",
+    "messages": [
+      "Compute 3 times 14"
+    ],
+    "expected": [
+      "42"
+    ]
+  },
+  {
+    "kind": "multiplication",
+    "messages": [
+      "Compute 32 times 5"
+    ],
+    "expected": [
+      "160"
+    ]
+  },
+  {
+    "kind": "multiplication",
+    "messages": [
+      "Compute 10 times 6"
+    ],
+    "expected": [
+      "60"
+    ]
+  },
+  {
+    "kind": "multiplication",
+    "messages": [
+      "Compute 29 times 2"
+    ],
+    "expected": [
+      "58"
+    ]
+  },
+  {
+    "kind": "multiplication",
+    "messages": [
+      "Compute 8 times 39"
+    ],
+    "expected": [
+      "312"
+    ]
+  },
+  {
+    "kind": "multiplication",
+    "messages": [
+      "Compute 10 times 11"
+    ],
+    "expected": [
+      "110"
+    ]
+  },
+  {
+    "kind": "multiplication",
+    "messages": [
+      "Compute 15 times 6"
+    ],
+    "expected": [
+      "90"
+    ]
+  },
+  {
+    "kind": "multiplication",
+    "messages": [
+      "Compute 2 times 31"
+    ],
+    "expected": [
+      "62"
+    ]
+  },
+  {
+    "kind": "multiplication",
+    "messages": [
+      "Compute 27 times 5"
+    ],
+    "expected": [
+      "135"
+    ]
+  },
+  {
+    "kind": "multiplication",
+    "messages": [
+      "Compute 13 times 27"
+    ],
+    "expected": [
+      "351"
+    ]
+  },
+  {
+    "kind": "multiplication",
+    "messages": [
+      "Compute 14 times 7"
+    ],
+    "expected": [
+      "98"
+    ]
+  },
+  {
+    "kind": "multiplication",
+    "messages": [
+      "Compute 7 times 33"
+    ],
+    "expected": [
+      "231"
+    ]
+  },
+  {
+    "kind": "multiplication",
+    "messages": [
+      "Compute 10 times 39"
+    ],
+    "expected": [
+      "390"
+    ]
+  },
+  {
+    "kind": "multiplication",
+    "messages": [
+      "Compute 2 times 28"
+    ],
+    "expected": [
+      "56"
+    ]
+  },
+  {
+    "kind": "multiplication",
+    "messages": [
+      "Compute 0 times 16"
+    ],
+    "expected": [
+      "0"
+    ]
+  },
+  {
+    "kind": "multiplication",
+    "messages": [
+      "Compute 9 times 34"
+    ],
+    "expected": [
+      "306"
+    ]
+  },
+  {
+    "kind": "multiplication",
+    "messages": [
+      "Compute 25 times 9"
+    ],
+    "expected": [
+      "225"
+    ]
+  },
+  {
+    "kind": "multiplication",
+    "messages": [
+      "Compute 6 times 29"
+    ],
+    "expected": [
+      "174"
+    ]
+  },
+  {
+    "kind": "multiplication",
+    "messages": [
+      "Compute 3 times 24"
+    ],
+    "expected": [
+      "72"
+    ]
+  },
+  {
+    "kind": "multiplication",
+    "messages": [
+      "Compute 29 times 4"
+    ],
+    "expected": [
+      "116"
+    ]
+  },
+  {
+    "kind": "exact division",
+    "messages": [
+      "Compute 69 divided by 23"
+    ],
+    "expected": [
+      "3"
+    ]
+  },
+  {
+    "kind": "exact division",
+    "messages": [
+      "Compute 85 divided by 5"
+    ],
+    "expected": [
+      "17"
+    ]
+  },
+  {
+    "kind": "exact division",
+    "messages": [
+      "Compute 60 divided by 20"
+    ],
+    "expected": [
+      "3"
+    ]
+  },
+  {
+    "kind": "exact division",
+    "messages": [
+      "Compute 64 divided by 2"
+    ],
+    "expected": [
+      "32"
+    ]
+  },
+  {
+    "kind": "exact division",
+    "messages": [
+      "Compute 22 divided by 22"
+    ],
+    "expected": [
+      "1"
+    ]
+  },
+  {
+    "kind": "exact division",
+    "messages": [
+      "Compute 78 divided by 26"
+    ],
+    "expected": [
+      "3"
+    ]
+  },
+  {
+    "kind": "exact division",
+    "messages": [
+      "Compute 31 divided by 1"
+    ],
+    "expected": [
+      "31"
+    ]
+  },
+  {
+    "kind": "exact division",
+    "messages": [
+      "Compute 99 divided by 1"
+    ],
+    "expected": [
+      "99"
+    ]
+  },
+  {
+    "kind": "exact division",
+    "messages": [
+      "Compute 91 divided by 13"
+    ],
+    "expected": [
+      "7"
+    ]
+  },
+  {
+    "kind": "exact division",
+    "messages": [
+      "Compute 52 divided by 52"
+    ],
+    "expected": [
+      "1"
+    ]
+  },
+  {
+    "kind": "exact division",
+    "messages": [
+      "Compute 55 divided by 55"
+    ],
+    "expected": [
+      "1"
+    ]
+  },
+  {
+    "kind": "exact division",
+    "messages": [
+      "Compute 45 divided by 15"
+    ],
+    "expected": [
+      "3"
+    ]
+  },
+  {
+    "kind": "exact division",
+    "messages": [
+      "Compute 56 divided by 1"
+    ],
+    "expected": [
+      "56"
+    ]
+  },
+  {
+    "kind": "exact division",
+    "messages": [
+      "Compute 91 divided by 7"
+    ],
+    "expected": [
+      "13"
+    ]
+  },
+  {
+    "kind": "exact division",
+    "messages": [
+      "Compute 96 divided by 96"
+    ],
+    "expected": [
+      "1"
+    ]
+  },
+  {
+    "kind": "exact division",
+    "messages": [
+      "Compute 13 divided by 13"
+    ],
+    "expected": [
+      "1"
+    ]
+  },
+  {
+    "kind": "exact division",
+    "messages": [
+      "Compute 80 divided by 16"
+    ],
+    "expected": [
+      "5"
+    ]
+  },
+  {
+    "kind": "exact division",
+    "messages": [
+      "Compute 85 divided by 17"
+    ],
+    "expected": [
+      "5"
+    ]
+  },
+  {
+    "kind": "exact division",
+    "messages": [
+      "Compute 42 divided by 2"
+    ],
+    "expected": [
+      "21"
+    ]
+  },
+  {
+    "kind": "exact division",
+    "messages": [
+      "Compute 72 divided by 36"
+    ],
+    "expected": [
+      "2"
+    ]
+  },
+  {
+    "kind": "exact division",
+    "messages": [
+      "Compute 93 divided by 1"
+    ],
+    "expected": [
+      "93"
+    ]
+  },
+  {
+    "kind": "exact division",
+    "messages": [
+      "Compute 54 divided by 27"
+    ],
+    "expected": [
+      "2"
+    ]
+  },
+  {
+    "kind": "exact division",
+    "messages": [
+      "Compute 51 divided by 3"
+    ],
+    "expected": [
+      "17"
+    ]
+  },
+  {
+    "kind": "exact division",
+    "messages": [
+      "Compute 96 divided by 12"
+    ],
+    "expected": [
+      "8"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 25 minus 10",
+      "Now subtract 18."
+    ],
+    "expected": [
+      "15",
+      "-3"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 11 plus 7",
+      "Now add 8."
+    ],
+    "expected": [
+      "18",
+      "26"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 10 divided by 1",
+      "Now subtract 7."
+    ],
+    "expected": [
+      "10",
+      "3"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 10 times 7",
+      "Now subtract 17."
+    ],
+    "expected": [
+      "70",
+      "53"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 23 plus 12",
+      "Now subtract 3."
+    ],
+    "expected": [
+      "35",
+      "32"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 3 plus 11",
+      "Now add 20."
+    ],
+    "expected": [
+      "14",
+      "34"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 38 plus 4",
+      "Now add 16."
+    ],
+    "expected": [
+      "42",
+      "58"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 28 plus 2",
+      "Now add 18."
+    ],
+    "expected": [
+      "30",
+      "48"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 37 plus 5",
+      "Now add 17."
+    ],
+    "expected": [
+      "42",
+      "59"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 11 plus 14",
+      "Now subtract 18."
+    ],
+    "expected": [
+      "25",
+      "7"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 35 minus 6",
+      "Now subtract 17."
+    ],
+    "expected": [
+      "29",
+      "12"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 17 minus 2",
+      "Now subtract 5."
+    ],
+    "expected": [
+      "15",
+      "10"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 0 plus 15",
+      "Now subtract 5."
+    ],
+    "expected": [
+      "15",
+      "10"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 13 plus 17",
+      "Now add 12."
+    ],
+    "expected": [
+      "30",
+      "42"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 12 times 6",
+      "Now subtract 9."
+    ],
+    "expected": [
+      "72",
+      "63"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 36 minus 10",
+      "Now subtract 9."
+    ],
+    "expected": [
+      "26",
+      "17"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 14 plus 16",
+      "Now add 14."
+    ],
+    "expected": [
+      "30",
+      "44"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 11 plus 18",
+      "Now subtract 8."
+    ],
+    "expected": [
+      "29",
+      "21"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 20 plus 4",
+      "Now subtract 6."
+    ],
+    "expected": [
+      "24",
+      "18"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 30 plus 1",
+      "Now subtract 13."
+    ],
+    "expected": [
+      "31",
+      "18"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 20 plus 14",
+      "Now add 7."
+    ],
+    "expected": [
+      "34",
+      "41"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 12 minus 16",
+      "Now subtract 21."
+    ],
+    "expected": [
+      "-4",
+      "-25"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 38 plus 13",
+      "Now subtract 22."
+    ],
+    "expected": [
+      "51",
+      "29"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 38 plus 18",
+      "Now subtract 4."
+    ],
+    "expected": [
+      "56",
+      "52"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 29 plus 4",
+      "Now subtract 10."
+    ],
+    "expected": [
+      "33",
+      "23"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 27 minus 17",
+      "Now subtract 13."
+    ],
+    "expected": [
+      "10",
+      "-3"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 34 plus 9",
+      "Now add 5."
+    ],
+    "expected": [
+      "43",
+      "48"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 21 plus 18",
+      "Now add 18."
+    ],
+    "expected": [
+      "39",
+      "57"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 23 plus 2",
+      "Now add 25."
+    ],
+    "expected": [
+      "25",
+      "50"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 8 plus 16",
+      "Now add 20."
+    ],
+    "expected": [
+      "24",
+      "44"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 12 times 11",
+      "Now add 19."
+    ],
+    "expected": [
+      "132",
+      "151"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 29 plus 16",
+      "Now subtract 7."
+    ],
+    "expected": [
+      "45",
+      "38"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 31 minus 8",
+      "Now add 22."
+    ],
+    "expected": [
+      "23",
+      "45"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 3 times 11",
+      "Now subtract 20."
+    ],
+    "expected": [
+      "33",
+      "13"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 29 plus 17",
+      "Now add 8."
+    ],
+    "expected": [
+      "46",
+      "54"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 22 plus 12",
+      "Now add 21."
+    ],
+    "expected": [
+      "34",
+      "55"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 39 plus 18",
+      "Now add 25."
+    ],
+    "expected": [
+      "57",
+      "82"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 0 plus 19",
+      "Now add 11."
+    ],
+    "expected": [
+      "19",
+      "30"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 30 divided by 3",
+      "Now subtract 25."
+    ],
+    "expected": [
+      "10",
+      "-15"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 24 plus 14",
+      "Now add 18."
+    ],
+    "expected": [
+      "38",
+      "56"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 2 minus 3",
+      "Now add 18."
+    ],
+    "expected": [
+      "-1",
+      "17"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 20 minus 9",
+      "Now subtract 17."
+    ],
+    "expected": [
+      "11",
+      "-6"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 40 divided by 4",
+      "Now add 16."
+    ],
+    "expected": [
+      "10",
+      "26"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 7 plus 17",
+      "Now add 23."
+    ],
+    "expected": [
+      "24",
+      "47"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 12 times 7",
+      "Now subtract 20."
+    ],
+    "expected": [
+      "84",
+      "64"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 26 plus 17",
+      "Now subtract 3."
+    ],
+    "expected": [
+      "43",
+      "40"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 20 minus 12",
+      "Now subtract 18."
+    ],
+    "expected": [
+      "8",
+      "-10"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 33 minus 11",
+      "Now subtract 6."
+    ],
+    "expected": [
+      "22",
+      "16"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 29 plus 0",
+      "Now subtract 12."
+    ],
+    "expected": [
+      "29",
+      "17"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 39 plus 8",
+      "Now subtract 1."
+    ],
+    "expected": [
+      "47",
+      "46"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 6 plus 10",
+      "Now add 1."
+    ],
+    "expected": [
+      "16",
+      "17"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 30 plus 19",
+      "Now subtract 24."
+    ],
+    "expected": [
+      "49",
+      "25"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 27 minus 14",
+      "Now add 2."
+    ],
+    "expected": [
+      "13",
+      "15"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 12 plus 15",
+      "Now add 1."
+    ],
+    "expected": [
+      "27",
+      "28"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 5 plus 15",
+      "Now subtract 2."
+    ],
+    "expected": [
+      "20",
+      "18"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 26 plus 9",
+      "Now add 18."
+    ],
+    "expected": [
+      "35",
+      "53"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 26 plus 6",
+      "Now subtract 15."
+    ],
+    "expected": [
+      "32",
+      "17"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 24 minus 12",
+      "Now add 1."
+    ],
+    "expected": [
+      "12",
+      "13"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 90 divided by 9",
+      "Now add 13."
+    ],
+    "expected": [
+      "10",
+      "23"
+    ]
+  },
+  {
+    "kind": "two-turn arithmetic",
+    "messages": [
+      "Compute 3 plus 19",
+      "Now subtract 23."
+    ],
+    "expected": [
+      "22",
+      "-1"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 17 minus 4",
+      "Now subtract 6.",
+      "Now add 9."
+    ],
+    "expected": [
+      "13",
+      "7",
+      "16"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 31 plus 3",
+      "Now subtract 13.",
+      "Now subtract 25."
+    ],
+    "expected": [
+      "34",
+      "21",
+      "-4"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 13 minus 16",
+      "Now subtract 17.",
+      "Now subtract 1."
+    ],
+    "expected": [
+      "-3",
+      "-20",
+      "-21"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 15 plus 19",
+      "Now subtract 9.",
+      "Now add 14."
+    ],
+    "expected": [
+      "34",
+      "25",
+      "39"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 2 plus 10",
+      "Now add 21.",
+      "Now subtract 13."
+    ],
+    "expected": [
+      "12",
+      "33",
+      "20"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 25 minus 8",
+      "Now subtract 11.",
+      "Now add 1."
+    ],
+    "expected": [
+      "17",
+      "6",
+      "7"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 27 minus 8",
+      "Now subtract 15.",
+      "Now add 8."
+    ],
+    "expected": [
+      "19",
+      "4",
+      "12"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 1 minus 13",
+      "Now add 21.",
+      "Now subtract 14."
+    ],
+    "expected": [
+      "-12",
+      "9",
+      "-5"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 30 plus 8",
+      "Now add 10.",
+      "Now subtract 18."
+    ],
+    "expected": [
+      "38",
+      "48",
+      "30"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 20 minus 10",
+      "Now subtract 17.",
+      "Now subtract 9."
+    ],
+    "expected": [
+      "10",
+      "-7",
+      "-16"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 38 plus 16",
+      "Now add 1.",
+      "Now add 7."
+    ],
+    "expected": [
+      "54",
+      "55",
+      "62"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 29 plus 6",
+      "Now add 8.",
+      "Now subtract 20."
+    ],
+    "expected": [
+      "35",
+      "43",
+      "23"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 4 plus 15",
+      "Now add 10.",
+      "Now subtract 12."
+    ],
+    "expected": [
+      "19",
+      "29",
+      "17"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 21 plus 11",
+      "Now add 16.",
+      "Now add 11."
+    ],
+    "expected": [
+      "32",
+      "48",
+      "59"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 13 plus 11",
+      "Now subtract 2.",
+      "Now add 13."
+    ],
+    "expected": [
+      "24",
+      "22",
+      "35"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 20 plus 6",
+      "Now subtract 7.",
+      "Now add 6."
+    ],
+    "expected": [
+      "26",
+      "19",
+      "25"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 17 plus 6",
+      "Now add 24.",
+      "Now add 2."
+    ],
+    "expected": [
+      "23",
+      "47",
+      "49"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 33 plus 3",
+      "Now subtract 12.",
+      "Now add 25."
+    ],
+    "expected": [
+      "36",
+      "24",
+      "49"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 25 plus 14",
+      "Now add 12.",
+      "Now add 8."
+    ],
+    "expected": [
+      "39",
+      "51",
+      "59"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 28 plus 13",
+      "Now subtract 16.",
+      "Now add 16."
+    ],
+    "expected": [
+      "41",
+      "25",
+      "41"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 11 plus 13",
+      "Now add 19.",
+      "Now add 1."
+    ],
+    "expected": [
+      "24",
+      "43",
+      "44"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 26 plus 2",
+      "Now subtract 11.",
+      "Now subtract 25."
+    ],
+    "expected": [
+      "28",
+      "17",
+      "-8"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 36 plus 5",
+      "Now subtract 25.",
+      "Now subtract 3."
+    ],
+    "expected": [
+      "41",
+      "16",
+      "13"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 3 plus 14",
+      "Now add 17.",
+      "Now subtract 14."
+    ],
+    "expected": [
+      "17",
+      "34",
+      "20"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 14 plus 8",
+      "Now add 18.",
+      "Now subtract 24."
+    ],
+    "expected": [
+      "22",
+      "40",
+      "16"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 5 plus 10",
+      "Now add 8.",
+      "Now add 21."
+    ],
+    "expected": [
+      "15",
+      "23",
+      "44"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 15 minus 16",
+      "Now subtract 1.",
+      "Now subtract 2."
+    ],
+    "expected": [
+      "-1",
+      "-2",
+      "-4"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 32 plus 8",
+      "Now add 4.",
+      "Now subtract 22."
+    ],
+    "expected": [
+      "40",
+      "44",
+      "22"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 10 times 12",
+      "Now subtract 23.",
+      "Now subtract 23."
+    ],
+    "expected": [
+      "120",
+      "97",
+      "74"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 10 times 5",
+      "Now add 7.",
+      "Now subtract 15."
+    ],
+    "expected": [
+      "50",
+      "57",
+      "42"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 12 times 5",
+      "Now add 9.",
+      "Now add 10."
+    ],
+    "expected": [
+      "60",
+      "69",
+      "79"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 37 minus 17",
+      "Now subtract 4.",
+      "Now subtract 10."
+    ],
+    "expected": [
+      "20",
+      "16",
+      "6"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 0 plus 18",
+      "Now subtract 4.",
+      "Now add 12."
+    ],
+    "expected": [
+      "18",
+      "14",
+      "26"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 1 plus 19",
+      "Now add 14.",
+      "Now add 15."
+    ],
+    "expected": [
+      "20",
+      "34",
+      "49"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 35 minus 2",
+      "Now add 1.",
+      "Now subtract 7."
+    ],
+    "expected": [
+      "33",
+      "34",
+      "27"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 15 minus 11",
+      "Now subtract 14.",
+      "Now subtract 7."
+    ],
+    "expected": [
+      "4",
+      "-10",
+      "-17"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 35 plus 5",
+      "Now subtract 18.",
+      "Now add 1."
+    ],
+    "expected": [
+      "40",
+      "22",
+      "23"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 24 plus 17",
+      "Now subtract 15.",
+      "Now subtract 19."
+    ],
+    "expected": [
+      "41",
+      "26",
+      "7"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 5 times 11",
+      "Now add 16.",
+      "Now add 12."
+    ],
+    "expected": [
+      "55",
+      "71",
+      "83"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 18 plus 9",
+      "Now add 23.",
+      "Now add 25."
+    ],
+    "expected": [
+      "27",
+      "50",
+      "75"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 12 plus 6",
+      "Now subtract 12.",
+      "Now add 17."
+    ],
+    "expected": [
+      "18",
+      "6",
+      "23"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 27 plus 12",
+      "Now subtract 19.",
+      "Now add 24."
+    ],
+    "expected": [
+      "39",
+      "20",
+      "44"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 2 minus 12",
+      "Now subtract 16.",
+      "Now add 20."
+    ],
+    "expected": [
+      "-10",
+      "-26",
+      "-6"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 32 plus 5",
+      "Now subtract 6.",
+      "Now add 25."
+    ],
+    "expected": [
+      "37",
+      "31",
+      "56"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 38 plus 15",
+      "Now add 10.",
+      "Now subtract 3."
+    ],
+    "expected": [
+      "53",
+      "63",
+      "60"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 22 plus 15",
+      "Now add 13.",
+      "Now add 18."
+    ],
+    "expected": [
+      "37",
+      "50",
+      "68"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 12 minus 7",
+      "Now add 9.",
+      "Now add 2."
+    ],
+    "expected": [
+      "5",
+      "14",
+      "16"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 16 plus 15",
+      "Now add 12.",
+      "Now subtract 5."
+    ],
+    "expected": [
+      "31",
+      "43",
+      "38"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 32 plus 15",
+      "Now subtract 13.",
+      "Now subtract 15."
+    ],
+    "expected": [
+      "47",
+      "34",
+      "19"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 14 minus 2",
+      "Now subtract 15.",
+      "Now subtract 7."
+    ],
+    "expected": [
+      "12",
+      "-3",
+      "-10"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 5 minus 10",
+      "Now add 24.",
+      "Now add 19."
+    ],
+    "expected": [
+      "-5",
+      "19",
+      "38"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 32 minus 17",
+      "Now subtract 2.",
+      "Now add 3."
+    ],
+    "expected": [
+      "15",
+      "13",
+      "16"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 34 plus 17",
+      "Now subtract 1.",
+      "Now subtract 1."
+    ],
+    "expected": [
+      "51",
+      "50",
+      "49"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 12 times 2",
+      "Now subtract 1.",
+      "Now subtract 19."
+    ],
+    "expected": [
+      "24",
+      "23",
+      "4"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 3 plus 16",
+      "Now subtract 9.",
+      "Now add 8."
+    ],
+    "expected": [
+      "19",
+      "10",
+      "18"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 32 minus 14",
+      "Now subtract 2.",
+      "Now subtract 6."
+    ],
+    "expected": [
+      "18",
+      "16",
+      "10"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 39 plus 11",
+      "Now add 4.",
+      "Now add 19."
+    ],
+    "expected": [
+      "50",
+      "54",
+      "73"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 30 plus 17",
+      "Now subtract 19.",
+      "Now subtract 2."
+    ],
+    "expected": [
+      "47",
+      "28",
+      "26"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 20 divided by 2",
+      "Now add 25.",
+      "Now add 9."
+    ],
+    "expected": [
+      "10",
+      "35",
+      "44"
+    ]
+  },
+  {
+    "kind": "three-turn arithmetic",
+    "messages": [
+      "Compute 34 plus 14",
+      "Now add 7.",
+      "Now subtract 5."
+    ],
+    "expected": [
+      "48",
+      "55",
+      "50"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 28 plus 3",
+      "Now subtract 8.",
+      "Now subtract 21.",
+      "What is the result now?"
+    ],
+    "expected": [
+      "31",
+      "23",
+      "2",
+      "2"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 22 plus 17",
+      "Now add 13.",
+      "Now add 8.",
+      "Undo the last step."
+    ],
+    "expected": [
+      "39",
+      "52",
+      "60",
+      "52"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 21 plus 16",
+      "Now subtract 3.",
+      "Now subtract 10.",
+      "What is the result now?"
+    ],
+    "expected": [
+      "37",
+      "34",
+      "24",
+      "24"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 18 plus 19",
+      "Now subtract 23.",
+      "Now subtract 2.",
+      "What was the result before the last step?"
+    ],
+    "expected": [
+      "37",
+      "14",
+      "12",
+      "14"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 11 minus 2",
+      "Now subtract 1.",
+      "Now subtract 13.",
+      "Undo the last step."
+    ],
+    "expected": [
+      "9",
+      "8",
+      "-5",
+      "8"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 36 minus 16",
+      "Now subtract 25.",
+      "Now subtract 25.",
+      "Undo the last step."
+    ],
+    "expected": [
+      "20",
+      "-5",
+      "-30",
+      "-5"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 36 plus 19",
+      "Now subtract 13.",
+      "Now subtract 24.",
+      "What is the result now?"
+    ],
+    "expected": [
+      "55",
+      "42",
+      "18",
+      "18"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 11 plus 11",
+      "Now subtract 21.",
+      "Now subtract 5.",
+      "Undo the last step."
+    ],
+    "expected": [
+      "22",
+      "1",
+      "-4",
+      "1"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 11 minus 3",
+      "Now add 23.",
+      "Now subtract 7.",
+      "What was the starting result?"
+    ],
+    "expected": [
+      "8",
+      "31",
+      "24",
+      "8"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 21 plus 5",
+      "Now subtract 11.",
+      "Now add 9.",
+      "Undo the last step."
+    ],
+    "expected": [
+      "26",
+      "15",
+      "24",
+      "15"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 23 plus 14",
+      "Now add 21.",
+      "Now subtract 19.",
+      "What was the result before the last step?"
+    ],
+    "expected": [
+      "37",
+      "58",
+      "39",
+      "58"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 11 plus 15",
+      "Now subtract 15.",
+      "Now subtract 10.",
+      "Undo the last step."
+    ],
+    "expected": [
+      "26",
+      "11",
+      "1",
+      "11"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 34 plus 12",
+      "Now add 6.",
+      "Now add 21.",
+      "Undo the last step."
+    ],
+    "expected": [
+      "46",
+      "52",
+      "73",
+      "52"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 34 plus 11",
+      "Now add 25.",
+      "Now add 5.",
+      "What is the result now?"
+    ],
+    "expected": [
+      "45",
+      "70",
+      "75",
+      "75"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 29 plus 9",
+      "Now subtract 9.",
+      "Now add 11.",
+      "What was the starting result?"
+    ],
+    "expected": [
+      "38",
+      "29",
+      "40",
+      "38"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 29 plus 14",
+      "Now subtract 24.",
+      "Now subtract 11.",
+      "What was the result before the last step?"
+    ],
+    "expected": [
+      "43",
+      "19",
+      "8",
+      "19"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 15 plus 13",
+      "Now subtract 19.",
+      "Now add 23.",
+      "What was the starting result?"
+    ],
+    "expected": [
+      "28",
+      "9",
+      "32",
+      "28"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 11 minus 16",
+      "Now subtract 11.",
+      "Now add 14.",
+      "What is the result now?"
+    ],
+    "expected": [
+      "-5",
+      "-16",
+      "-2",
+      "-2"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 6 minus 15",
+      "Now subtract 17.",
+      "Now subtract 14.",
+      "What was the starting result?"
+    ],
+    "expected": [
+      "-9",
+      "-26",
+      "-40",
+      "-9"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 6 plus 14",
+      "Now add 10.",
+      "Now subtract 21.",
+      "What is the result now?"
+    ],
+    "expected": [
+      "20",
+      "30",
+      "9",
+      "9"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 24 minus 17",
+      "Now subtract 5.",
+      "Now subtract 14.",
+      "What was the starting result?"
+    ],
+    "expected": [
+      "7",
+      "2",
+      "-12",
+      "7"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 35 plus 7",
+      "Now add 21.",
+      "Now subtract 6.",
+      "What was the result before the last step?"
+    ],
+    "expected": [
+      "42",
+      "63",
+      "57",
+      "63"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 8 plus 18",
+      "Now add 17.",
+      "Now add 23.",
+      "What is the result now?"
+    ],
+    "expected": [
+      "26",
+      "43",
+      "66",
+      "66"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 37 minus 10",
+      "Now add 7.",
+      "Now subtract 6.",
+      "What is the result now?"
+    ],
+    "expected": [
+      "27",
+      "34",
+      "28",
+      "28"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 1 minus 15",
+      "Now subtract 16.",
+      "Now add 16.",
+      "What is the result now?"
+    ],
+    "expected": [
+      "-14",
+      "-30",
+      "-14",
+      "-14"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 12 times 3",
+      "Now add 16.",
+      "Now add 24.",
+      "What was the starting result?"
+    ],
+    "expected": [
+      "36",
+      "52",
+      "76",
+      "36"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 26 plus 19",
+      "Now subtract 16.",
+      "Now add 15.",
+      "What was the result before the last step?"
+    ],
+    "expected": [
+      "45",
+      "29",
+      "44",
+      "29"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 30 minus 6",
+      "Now subtract 1.",
+      "Now subtract 2.",
+      "What was the starting result?"
+    ],
+    "expected": [
+      "24",
+      "23",
+      "21",
+      "24"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 16 minus 14",
+      "Now subtract 23.",
+      "Now add 21.",
+      "Undo the last step."
+    ],
+    "expected": [
+      "2",
+      "-21",
+      "0",
+      "-21"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 31 plus 11",
+      "Now subtract 25.",
+      "Now subtract 10.",
+      "Undo the last step."
+    ],
+    "expected": [
+      "42",
+      "17",
+      "7",
+      "17"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 6 plus 15",
+      "Now subtract 20.",
+      "Now subtract 25.",
+      "What was the starting result?"
+    ],
+    "expected": [
+      "21",
+      "1",
+      "-24",
+      "21"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 38 plus 9",
+      "Now add 18.",
+      "Now add 3.",
+      "What is the result now?"
+    ],
+    "expected": [
+      "47",
+      "65",
+      "68",
+      "68"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 17 minus 12",
+      "Now subtract 21.",
+      "Now add 6.",
+      "What was the result before the last step?"
+    ],
+    "expected": [
+      "5",
+      "-16",
+      "-10",
+      "-16"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 10 plus 11",
+      "Now add 13.",
+      "Now subtract 17.",
+      "Undo the last step."
+    ],
+    "expected": [
+      "21",
+      "34",
+      "17",
+      "34"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 32 plus 0",
+      "Now add 9.",
+      "Now subtract 4.",
+      "What is the result now?"
+    ],
+    "expected": [
+      "32",
+      "41",
+      "37",
+      "37"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 36 plus 0",
+      "Now subtract 6.",
+      "Now add 16.",
+      "What is the result now?"
+    ],
+    "expected": [
+      "36",
+      "30",
+      "46",
+      "46"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 11 times 10",
+      "Now add 1.",
+      "Now subtract 24.",
+      "What was the starting result?"
+    ],
+    "expected": [
+      "110",
+      "111",
+      "87",
+      "110"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 26 minus 4",
+      "Now add 1.",
+      "Now add 16.",
+      "What was the result before the last step?"
+    ],
+    "expected": [
+      "22",
+      "23",
+      "39",
+      "23"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 4 minus 8",
+      "Now subtract 8.",
+      "Now add 4.",
+      "Undo the last step."
+    ],
+    "expected": [
+      "-4",
+      "-12",
+      "-8",
+      "-12"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 12 minus 1",
+      "Now add 15.",
+      "Now subtract 14.",
+      "What was the result before the last step?"
+    ],
+    "expected": [
+      "11",
+      "26",
+      "12",
+      "26"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 1 plus 18",
+      "Now subtract 5.",
+      "Now add 4.",
+      "Undo the last step."
+    ],
+    "expected": [
+      "19",
+      "14",
+      "18",
+      "14"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 37 minus 11",
+      "Now add 1.",
+      "Now add 9.",
+      "What was the starting result?"
+    ],
+    "expected": [
+      "26",
+      "27",
+      "36",
+      "26"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 19 plus 10",
+      "Now add 13.",
+      "Now add 1.",
+      "What was the starting result?"
+    ],
+    "expected": [
+      "29",
+      "42",
+      "43",
+      "29"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 24 minus 2",
+      "Now subtract 16.",
+      "Now subtract 8.",
+      "Undo the last step."
+    ],
+    "expected": [
+      "22",
+      "6",
+      "-2",
+      "6"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 14 minus 0",
+      "Now subtract 3.",
+      "Now add 15.",
+      "What was the starting result?"
+    ],
+    "expected": [
+      "14",
+      "11",
+      "26",
+      "14"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 23 minus 19",
+      "Now add 3.",
+      "Now subtract 15.",
+      "What is the result now?"
+    ],
+    "expected": [
+      "4",
+      "7",
+      "-8",
+      "-8"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 21 plus 6",
+      "Now subtract 14.",
+      "Now add 7.",
+      "What was the result before the last step?"
+    ],
+    "expected": [
+      "27",
+      "13",
+      "20",
+      "13"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 32 plus 3",
+      "Now subtract 21.",
+      "Now subtract 15.",
+      "What was the starting result?"
+    ],
+    "expected": [
+      "35",
+      "14",
+      "-1",
+      "35"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 31 plus 14",
+      "Now add 18.",
+      "Now add 21.",
+      "What was the starting result?"
+    ],
+    "expected": [
+      "45",
+      "63",
+      "84",
+      "45"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 16 minus 10",
+      "Now add 5.",
+      "Now subtract 10.",
+      "What was the starting result?"
+    ],
+    "expected": [
+      "6",
+      "11",
+      "1",
+      "6"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 36 plus 16",
+      "Now add 16.",
+      "Now add 16.",
+      "What was the starting result?"
+    ],
+    "expected": [
+      "52",
+      "68",
+      "84",
+      "52"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 12 plus 19",
+      "Now add 2.",
+      "Now subtract 25.",
+      "What was the starting result?"
+    ],
+    "expected": [
+      "31",
+      "33",
+      "8",
+      "31"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 15 minus 13",
+      "Now subtract 4.",
+      "Now add 11.",
+      "Undo the last step."
+    ],
+    "expected": [
+      "2",
+      "-2",
+      "9",
+      "-2"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 36 plus 4",
+      "Now add 9.",
+      "Now subtract 11.",
+      "Undo the last step."
+    ],
+    "expected": [
+      "40",
+      "49",
+      "38",
+      "49"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 4 minus 14",
+      "Now subtract 8.",
+      "Now add 8.",
+      "Undo the last step."
+    ],
+    "expected": [
+      "-10",
+      "-18",
+      "-10",
+      "-18"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 12 plus 14",
+      "Now add 9.",
+      "Now subtract 5.",
+      "What was the result before the last step?"
+    ],
+    "expected": [
+      "26",
+      "35",
+      "30",
+      "35"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 13 plus 8",
+      "Now subtract 12.",
+      "Now add 21.",
+      "What was the result before the last step?"
+    ],
+    "expected": [
+      "21",
+      "9",
+      "30",
+      "9"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 10 times 3",
+      "Now subtract 3.",
+      "Now add 20.",
+      "What is the result now?"
+    ],
+    "expected": [
+      "30",
+      "27",
+      "47",
+      "47"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 20 plus 1",
+      "Now add 21.",
+      "Now add 21.",
+      "What is the result now?"
+    ],
+    "expected": [
+      "21",
+      "42",
+      "63",
+      "63"
+    ]
+  },
+  {
+    "kind": "arithmetic with recall",
+    "messages": [
+      "Compute 8 plus 13",
+      "Now subtract 19.",
+      "Now subtract 14.",
+      "What was the starting result?"
+    ],
+    "expected": [
+      "21",
+      "2",
+      "-12",
+      "21"
+    ]
+  },
+  {
+    "kind": "correction recall",
+    "messages": [
+      "My book is gray.",
+      "Change to orange.",
+      "Color now?",
+      "Original color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Orange.",
+      "Gray."
+    ]
+  },
+  {
+    "kind": "correction recall",
+    "messages": [
+      "My mug is red.",
+      "Change to gray.",
+      "Color now?",
+      "Original color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Gray.",
+      "Red."
+    ]
+  },
+  {
+    "kind": "correction recall",
+    "messages": [
+      "My mug is purple.",
+      "Change to black.",
+      "Color now?",
+      "Original color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Black.",
+      "Purple."
+    ]
+  },
+  {
+    "kind": "correction recall",
+    "messages": [
+      "My book is blue.",
+      "It's green now.",
+      "Color now?",
+      "Original color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Green.",
+      "Blue."
+    ]
+  },
+  {
+    "kind": "correction recall",
+    "messages": [
+      "My ball is yellow.",
+      "I meant orange.",
+      "Color now?",
+      "Original color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Orange.",
+      "Yellow."
+    ]
+  },
+  {
+    "kind": "correction recall",
+    "messages": [
+      "My pen is gray.",
+      "I meant yellow.",
+      "Color now?",
+      "Original color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Yellow.",
+      "Gray."
+    ]
+  },
+  {
+    "kind": "correction recall",
+    "messages": [
+      "My bag is pink.",
+      "I meant green.",
+      "Color now?",
+      "Original color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Green.",
+      "Pink."
+    ]
+  },
+  {
+    "kind": "correction recall",
+    "messages": [
+      "My pen is orange.",
+      "Change to pink.",
+      "Color now?",
+      "Original color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Pink.",
+      "Orange."
+    ]
+  },
+  {
+    "kind": "correction recall",
+    "messages": [
+      "My book is blue.",
+      "It's red now.",
+      "Color now?",
+      "Original color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Red.",
+      "Blue."
+    ]
+  },
+  {
+    "kind": "correction recall",
+    "messages": [
+      "My bag is blue.",
+      "It's yellow now.",
+      "Color now?",
+      "Original color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Yellow.",
+      "Blue."
+    ]
+  },
+  {
+    "kind": "correction recall",
+    "messages": [
+      "My cup is green.",
+      "Change to purple.",
+      "Color now?",
+      "Original color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Purple.",
+      "Green."
+    ]
+  },
+  {
+    "kind": "correction recall",
+    "messages": [
+      "My book is gray.",
+      "It's purple now.",
+      "Color now?",
+      "Original color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Purple.",
+      "Gray."
+    ]
+  },
+  {
+    "kind": "correction recall",
+    "messages": [
+      "My box is orange.",
+      "Change to green.",
+      "Color now?",
+      "Original color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Green.",
+      "Orange."
+    ]
+  },
+  {
+    "kind": "correction recall",
+    "messages": [
+      "My hat is red.",
+      "It's green now.",
+      "Color now?",
+      "Original color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Green.",
+      "Red."
+    ]
+  },
+  {
+    "kind": "correction recall",
+    "messages": [
+      "My bike is white.",
+      "It's black now.",
+      "Color now?",
+      "Original color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Black.",
+      "White."
+    ]
+  },
+  {
+    "kind": "correction recall",
+    "messages": [
+      "My bike is gray.",
+      "Change to pink.",
+      "Color now?",
+      "Original color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Pink.",
+      "Gray."
+    ]
+  },
+  {
+    "kind": "correction recall",
+    "messages": [
+      "My ball is pink.",
+      "It's orange now.",
+      "Color now?",
+      "Original color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Orange.",
+      "Pink."
+    ]
+  },
+  {
+    "kind": "correction recall",
+    "messages": [
+      "My bike is purple.",
+      "It's pink now.",
+      "Color now?",
+      "Original color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Pink.",
+      "Purple."
+    ]
+  },
+  {
+    "kind": "correction recall",
+    "messages": [
+      "My hat is green.",
+      "It's pink now.",
+      "Color now?",
+      "Original color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Pink.",
+      "Green."
+    ]
+  },
+  {
+    "kind": "correction recall",
+    "messages": [
+      "My bag is pink.",
+      "It's red now.",
+      "Color now?",
+      "Original color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Red.",
+      "Pink."
+    ]
+  },
+  {
+    "kind": "correction recall",
+    "messages": [
+      "My coat is orange.",
+      "It's yellow now.",
+      "Color now?",
+      "Original color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Yellow.",
+      "Orange."
+    ]
+  },
+  {
+    "kind": "correction recall",
+    "messages": [
+      "My cup is red.",
+      "I meant gray.",
+      "Color now?",
+      "Original color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Gray.",
+      "Red."
+    ]
+  },
+  {
+    "kind": "correction recall",
+    "messages": [
+      "My coat is gray.",
+      "Change to purple.",
+      "Color now?",
+      "Original color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Purple.",
+      "Gray."
+    ]
+  },
+  {
+    "kind": "correction recall",
+    "messages": [
+      "My bike is black.",
+      "I meant pink.",
+      "Color now?",
+      "Original color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Pink.",
+      "Black."
+    ]
+  },
+  {
+    "kind": "correction recall",
+    "messages": [
+      "My bag is blue.",
+      "It's white now.",
+      "Color now?",
+      "Original color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "White.",
+      "Blue."
+    ]
+  },
+  {
+    "kind": "correction recall",
+    "messages": [
+      "My pen is blue.",
+      "I meant purple.",
+      "Color now?",
+      "Original color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Purple.",
+      "Blue."
+    ]
+  },
+  {
+    "kind": "correction recall",
+    "messages": [
+      "My bag is green.",
+      "Change to blue.",
+      "Color now?",
+      "Original color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Blue.",
+      "Green."
+    ]
+  },
+  {
+    "kind": "correction recall",
+    "messages": [
+      "My coat is green.",
+      "I meant gray.",
+      "Color now?",
+      "Original color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Gray.",
+      "Green."
+    ]
+  },
+  {
+    "kind": "correction recall",
+    "messages": [
+      "My coat is yellow.",
+      "It's black now.",
+      "Color now?",
+      "Original color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Black.",
+      "Yellow."
+    ]
+  },
+  {
+    "kind": "correction recall",
+    "messages": [
+      "My bag is pink.",
+      "I meant orange.",
+      "Color now?",
+      "Original color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Orange.",
+      "Pink."
+    ]
+  },
+  {
+    "kind": "correction recall",
+    "messages": [
+      "My book is yellow.",
+      "I meant green.",
+      "Color now?",
+      "Original color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Green.",
+      "Yellow."
+    ]
+  },
+  {
+    "kind": "correction recall",
+    "messages": [
+      "My ball is yellow.",
+      "It's blue now.",
+      "Color now?",
+      "Original color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Blue.",
+      "Yellow."
+    ]
+  },
+  {
+    "kind": "correction recall",
+    "messages": [
+      "My bike is pink.",
+      "Change to green.",
+      "Color now?",
+      "Original color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Green.",
+      "Pink."
+    ]
+  },
+  {
+    "kind": "correction recall",
+    "messages": [
+      "My box is black.",
+      "It's green now.",
+      "Color now?",
+      "Original color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Green.",
+      "Black."
+    ]
+  },
+  {
+    "kind": "correction recall",
+    "messages": [
+      "My mug is red.",
+      "Change to green.",
+      "Color now?",
+      "Original color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Green.",
+      "Red."
+    ]
+  },
+  {
+    "kind": "correction recall",
+    "messages": [
+      "My box is white.",
+      "I meant yellow.",
+      "Color now?",
+      "Original color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Yellow.",
+      "White."
+    ]
+  },
+  {
+    "kind": "correction recall",
+    "messages": [
+      "My box is purple.",
+      "It's yellow now.",
+      "Color now?",
+      "Original color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Yellow.",
+      "Purple."
+    ]
+  },
+  {
+    "kind": "correction recall",
+    "messages": [
+      "My bike is blue.",
+      "Change to pink.",
+      "Color now?",
+      "Original color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Pink.",
+      "Blue."
+    ]
+  },
+  {
+    "kind": "correction recall",
+    "messages": [
+      "My pen is blue.",
+      "I meant white.",
+      "Color now?",
+      "Original color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "White.",
+      "Blue."
+    ]
+  },
+  {
+    "kind": "correction recall",
+    "messages": [
+      "My pen is white.",
+      "Change to red.",
+      "Color now?",
+      "Original color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Red.",
+      "White."
+    ]
+  },
+  {
+    "kind": "correction recall",
+    "messages": [
+      "My coat is yellow.",
+      "It's white now.",
+      "Color now?",
+      "Original color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "White.",
+      "Yellow."
+    ]
+  },
+  {
+    "kind": "correction recall",
+    "messages": [
+      "My bag is orange.",
+      "It's white now.",
+      "Color now?",
+      "Original color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "White.",
+      "Orange."
+    ]
+  },
+  {
+    "kind": "correction recall",
+    "messages": [
+      "My hat is black.",
+      "I meant green.",
+      "Color now?",
+      "Original color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Green.",
+      "Black."
+    ]
+  },
+  {
+    "kind": "correction recall",
+    "messages": [
+      "My ball is yellow.",
+      "I meant green.",
+      "Color now?",
+      "Original color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Green.",
+      "Yellow."
+    ]
+  },
+  {
+    "kind": "correction recall",
+    "messages": [
+      "My bag is green.",
+      "It's white now.",
+      "Color now?",
+      "Original color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "White.",
+      "Green."
+    ]
+  },
+  {
+    "kind": "correction recall",
+    "messages": [
+      "My coat is red.",
+      "It's gray now.",
+      "Color now?",
+      "Original color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Gray.",
+      "Red."
+    ]
+  },
+  {
+    "kind": "correction recall",
+    "messages": [
+      "My coat is orange.",
+      "Change to pink.",
+      "Color now?",
+      "Original color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Pink.",
+      "Orange."
+    ]
+  },
+  {
+    "kind": "correction recall",
+    "messages": [
+      "My ball is red.",
+      "Change to gray.",
+      "Color now?",
+      "Original color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Gray.",
+      "Red."
+    ]
+  },
+  {
+    "kind": "correction recall",
+    "messages": [
+      "My book is purple.",
+      "Change to yellow.",
+      "Color now?",
+      "Original color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Yellow.",
+      "Purple."
+    ]
+  },
+  {
+    "kind": "correction recall",
+    "messages": [
+      "My bag is red.",
+      "Change to pink.",
+      "Color now?",
+      "Original color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Pink.",
+      "Red."
+    ]
+  },
+  {
+    "kind": "paired facts",
+    "messages": [
+      "My box is white.",
+      "My bag is purple.",
+      "Box color?",
+      "Bag color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "White.",
+      "Purple."
+    ]
+  },
+  {
+    "kind": "paired facts",
+    "messages": [
+      "My mug is green.",
+      "My pen is gray.",
+      "Pen color?",
+      "Mug color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Gray.",
+      "Green."
+    ]
+  },
+  {
+    "kind": "paired facts",
+    "messages": [
+      "My mug is blue.",
+      "My bag is black.",
+      "Bag color?",
+      "Mug color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Black.",
+      "Blue."
+    ]
+  },
+  {
+    "kind": "paired facts",
+    "messages": [
+      "My book is white.",
+      "My mug is blue.",
+      "Mug color?",
+      "Book color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Blue.",
+      "White."
+    ]
+  },
+  {
+    "kind": "paired facts",
+    "messages": [
+      "My hat is black.",
+      "My pen is gray.",
+      "Hat color?",
+      "Pen color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Black.",
+      "Gray."
+    ]
+  },
+  {
+    "kind": "paired facts",
+    "messages": [
+      "My ball is gray.",
+      "My hat is black.",
+      "Ball color?",
+      "Hat color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Gray.",
+      "Black."
+    ]
+  },
+  {
+    "kind": "paired facts",
+    "messages": [
+      "My coat is orange.",
+      "My hat is black.",
+      "Coat color?",
+      "Hat color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Orange.",
+      "Black."
+    ]
+  },
+  {
+    "kind": "paired facts",
+    "messages": [
+      "My ball is black.",
+      "My book is orange.",
+      "Ball color?",
+      "Book color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Black.",
+      "Orange."
+    ]
+  },
+  {
+    "kind": "paired facts",
+    "messages": [
+      "My pen is black.",
+      "My bike is pink.",
+      "Pen color?",
+      "Bike color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Black.",
+      "Pink."
+    ]
+  },
+  {
+    "kind": "paired facts",
+    "messages": [
+      "My book is blue.",
+      "My coat is white.",
+      "Coat color?",
+      "Book color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "White.",
+      "Blue."
+    ]
+  },
+  {
+    "kind": "paired facts",
+    "messages": [
+      "My hat is orange.",
+      "My ball is pink.",
+      "Hat color?",
+      "Ball color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Orange.",
+      "Pink."
+    ]
+  },
+  {
+    "kind": "paired facts",
+    "messages": [
+      "My coat is blue.",
+      "My bike is green.",
+      "Bike color?",
+      "Coat color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Green.",
+      "Blue."
+    ]
+  },
+  {
+    "kind": "paired facts",
+    "messages": [
+      "My bike is pink.",
+      "My coat is black.",
+      "Bike color?",
+      "Coat color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Pink.",
+      "Black."
+    ]
+  },
+  {
+    "kind": "paired facts",
+    "messages": [
+      "My pen is red.",
+      "My box is green.",
+      "Box color?",
+      "Pen color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Green.",
+      "Red."
+    ]
+  },
+  {
+    "kind": "paired facts",
+    "messages": [
+      "My coat is purple.",
+      "My bag is blue.",
+      "Coat color?",
+      "Bag color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Purple.",
+      "Blue."
+    ]
+  },
+  {
+    "kind": "paired facts",
+    "messages": [
+      "My hat is blue.",
+      "My box is green.",
+      "Box color?",
+      "Hat color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Green.",
+      "Blue."
+    ]
+  },
+  {
+    "kind": "paired facts",
+    "messages": [
+      "My book is blue.",
+      "My coat is orange.",
+      "Book color?",
+      "Coat color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Blue.",
+      "Orange."
+    ]
+  },
+  {
+    "kind": "paired facts",
+    "messages": [
+      "My coat is red.",
+      "My book is pink.",
+      "Coat color?",
+      "Book color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Red.",
+      "Pink."
+    ]
+  },
+  {
+    "kind": "paired facts",
+    "messages": [
+      "My coat is black.",
+      "My box is green.",
+      "Coat color?",
+      "Box color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Black.",
+      "Green."
+    ]
+  },
+  {
+    "kind": "paired facts",
+    "messages": [
+      "My bike is pink.",
+      "My box is white.",
+      "Bike color?",
+      "Box color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Pink.",
+      "White."
+    ]
+  },
+  {
+    "kind": "paired facts",
+    "messages": [
+      "My bike is orange.",
+      "My pen is white.",
+      "Pen color?",
+      "Bike color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "White.",
+      "Orange."
+    ]
+  },
+  {
+    "kind": "paired facts",
+    "messages": [
+      "My hat is orange.",
+      "My bag is gray.",
+      "Bag color?",
+      "Hat color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Gray.",
+      "Orange."
+    ]
+  },
+  {
+    "kind": "paired facts",
+    "messages": [
+      "My hat is pink.",
+      "My bike is orange.",
+      "Hat color?",
+      "Bike color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Pink.",
+      "Orange."
+    ]
+  },
+  {
+    "kind": "paired facts",
+    "messages": [
+      "My bag is purple.",
+      "My bike is yellow.",
+      "Bike color?",
+      "Bag color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Yellow.",
+      "Purple."
+    ]
+  },
+  {
+    "kind": "paired facts",
+    "messages": [
+      "My hat is black.",
+      "My cup is yellow.",
+      "Cup color?",
+      "Hat color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Yellow.",
+      "Black."
+    ]
+  },
+  {
+    "kind": "paired facts",
+    "messages": [
+      "My pen is yellow.",
+      "My coat is pink.",
+      "Coat color?",
+      "Pen color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Pink.",
+      "Yellow."
+    ]
+  },
+  {
+    "kind": "paired facts",
+    "messages": [
+      "My box is purple.",
+      "My hat is white.",
+      "Box color?",
+      "Hat color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Purple.",
+      "White."
+    ]
+  },
+  {
+    "kind": "paired facts",
+    "messages": [
+      "My mug is orange.",
+      "My pen is gray.",
+      "Pen color?",
+      "Mug color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Gray.",
+      "Orange."
+    ]
+  },
+  {
+    "kind": "paired facts",
+    "messages": [
+      "My ball is green.",
+      "My pen is orange.",
+      "Pen color?",
+      "Ball color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Orange.",
+      "Green."
+    ]
+  },
+  {
+    "kind": "paired facts",
+    "messages": [
+      "My ball is red.",
+      "My bag is yellow.",
+      "Bag color?",
+      "Ball color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Yellow.",
+      "Red."
+    ]
+  },
+  {
+    "kind": "paired facts",
+    "messages": [
+      "My coat is green.",
+      "My ball is gray.",
+      "Ball color?",
+      "Coat color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Gray.",
+      "Green."
+    ]
+  },
+  {
+    "kind": "paired facts",
+    "messages": [
+      "My bag is black.",
+      "My cup is orange.",
+      "Cup color?",
+      "Bag color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Orange.",
+      "Black."
+    ]
+  },
+  {
+    "kind": "paired facts",
+    "messages": [
+      "My hat is yellow.",
+      "My cup is black.",
+      "Hat color?",
+      "Cup color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Yellow.",
+      "Black."
+    ]
+  },
+  {
+    "kind": "paired facts",
+    "messages": [
+      "My pen is purple.",
+      "My bag is green.",
+      "Pen color?",
+      "Bag color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Purple.",
+      "Green."
+    ]
+  },
+  {
+    "kind": "paired facts",
+    "messages": [
+      "My coat is white.",
+      "My bike is purple.",
+      "Coat color?",
+      "Bike color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "White.",
+      "Purple."
+    ]
+  },
+  {
+    "kind": "paired facts",
+    "messages": [
+      "My mug is green.",
+      "My book is red.",
+      "Mug color?",
+      "Book color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Green.",
+      "Red."
+    ]
+  },
+  {
+    "kind": "paired facts",
+    "messages": [
+      "My pen is yellow.",
+      "My mug is black.",
+      "Mug color?",
+      "Pen color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Black.",
+      "Yellow."
+    ]
+  },
+  {
+    "kind": "paired facts",
+    "messages": [
+      "My book is green.",
+      "My box is gray.",
+      "Book color?",
+      "Box color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Green.",
+      "Gray."
+    ]
+  },
+  {
+    "kind": "paired facts",
+    "messages": [
+      "My coat is white.",
+      "My bag is yellow.",
+      "Bag color?",
+      "Coat color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Yellow.",
+      "White."
+    ]
+  },
+  {
+    "kind": "paired facts",
+    "messages": [
+      "My box is blue.",
+      "My hat is orange.",
+      "Hat color?",
+      "Box color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Orange.",
+      "Blue."
+    ]
+  },
+  {
+    "kind": "paired facts",
+    "messages": [
+      "My box is green.",
+      "My bike is black.",
+      "Box color?",
+      "Bike color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Green.",
+      "Black."
+    ]
+  },
+  {
+    "kind": "paired facts",
+    "messages": [
+      "My pen is yellow.",
+      "My cup is pink.",
+      "Cup color?",
+      "Pen color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Pink.",
+      "Yellow."
+    ]
+  },
+  {
+    "kind": "paired facts",
+    "messages": [
+      "My coat is black.",
+      "My bag is purple.",
+      "Coat color?",
+      "Bag color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Black.",
+      "Purple."
+    ]
+  },
+  {
+    "kind": "paired facts",
+    "messages": [
+      "My bag is pink.",
+      "My pen is red.",
+      "Bag color?",
+      "Pen color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Pink.",
+      "Red."
+    ]
+  },
+  {
+    "kind": "paired facts",
+    "messages": [
+      "My box is green.",
+      "My mug is blue.",
+      "Mug color?",
+      "Box color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Blue.",
+      "Green."
+    ]
+  },
+  {
+    "kind": "paired facts",
+    "messages": [
+      "My ball is orange.",
+      "My book is green.",
+      "Book color?",
+      "Ball color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Green.",
+      "Orange."
+    ]
+  },
+  {
+    "kind": "paired facts",
+    "messages": [
+      "My box is purple.",
+      "My mug is green.",
+      "Mug color?",
+      "Box color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Green.",
+      "Purple."
+    ]
+  },
+  {
+    "kind": "paired facts",
+    "messages": [
+      "My cup is blue.",
+      "My box is green.",
+      "Box color?",
+      "Cup color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Green.",
+      "Blue."
+    ]
+  },
+  {
+    "kind": "paired facts",
+    "messages": [
+      "My bike is orange.",
+      "My bag is yellow.",
+      "Bike color?",
+      "Bag color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Orange.",
+      "Yellow."
+    ]
+  },
+  {
+    "kind": "paired facts",
+    "messages": [
+      "My cup is red.",
+      "My book is blue.",
+      "Cup color?",
+      "Book color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Red.",
+      "Blue."
+    ]
+  },
+  {
+    "kind": "order recall",
+    "messages": [
+      "First: mango.",
+      "Second: apple.",
+      "Pick second?",
+      "Pick first?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Apple.",
+      "Mango."
+    ]
+  },
+  {
+    "kind": "order recall",
+    "messages": [
+      "First: apple.",
+      "Second: plum.",
+      "Which fruit was first?",
+      "Which fruit was second?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Apple.",
+      "Plum."
+    ]
+  },
+  {
+    "kind": "order recall",
+    "messages": [
+      "Orange first.",
+      "Cherry next.",
+      "Pick second?",
+      "Pick first?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Cherry.",
+      "Orange."
+    ]
+  },
+  {
+    "kind": "order recall",
+    "messages": [
+      "Peach first.",
+      "Grape next.",
+      "Which fruit was first?",
+      "Which fruit was second?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Peach.",
+      "Grape."
+    ]
+  },
+  {
+    "kind": "order recall",
+    "messages": [
+      "I picked grape first.",
+      "Then plum.",
+      "Pick first?",
+      "Pick second?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Grape.",
+      "Plum."
+    ]
+  },
+  {
+    "kind": "order recall",
+    "messages": [
+      "I picked pear first.",
+      "Then lime.",
+      "Which fruit was second?",
+      "Which fruit was first?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Lime.",
+      "Pear."
+    ]
+  },
+  {
+    "kind": "order recall",
+    "messages": [
+      "Apple first.",
+      "Pear next.",
+      "Which came second?",
+      "Which came first?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Pear.",
+      "Apple."
+    ]
+  },
+  {
+    "kind": "order recall",
+    "messages": [
+      "I picked apple first.",
+      "Then cherry.",
+      "Which came second?",
+      "Which came first?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Cherry.",
+      "Apple."
+    ]
+  },
+  {
+    "kind": "order recall",
+    "messages": [
+      "First: apple.",
+      "Second: mango.",
+      "Which fruit was first?",
+      "Which fruit was second?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Apple.",
+      "Mango."
+    ]
+  },
+  {
+    "kind": "order recall",
+    "messages": [
+      "First: apple.",
+      "Second: lime.",
+      "Which fruit was first?",
+      "Which fruit was second?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Apple.",
+      "Lime."
+    ]
+  },
+  {
+    "kind": "order recall",
+    "messages": [
+      "I picked peach first.",
+      "Then orange.",
+      "Which fruit was first?",
+      "Which fruit was second?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Peach.",
+      "Orange."
+    ]
+  },
+  {
+    "kind": "order recall",
+    "messages": [
+      "I picked grape first.",
+      "Then lime.",
+      "Which fruit was second?",
+      "Which fruit was first?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Lime.",
+      "Grape."
+    ]
+  },
+  {
+    "kind": "order recall",
+    "messages": [
+      "Pear first.",
+      "Peach next.",
+      "Which came second?",
+      "Which came first?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Peach.",
+      "Pear."
+    ]
+  },
+  {
+    "kind": "order recall",
+    "messages": [
+      "Plum first.",
+      "Lime next.",
+      "Pick second?",
+      "Pick first?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Lime.",
+      "Plum."
+    ]
+  },
+  {
+    "kind": "order recall",
+    "messages": [
+      "Lime first.",
+      "Peach next.",
+      "Pick second?",
+      "Pick first?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Peach.",
+      "Lime."
+    ]
+  },
+  {
+    "kind": "order recall",
+    "messages": [
+      "First: apple.",
+      "Second: orange.",
+      "Which came first?",
+      "Which came second?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Apple.",
+      "Orange."
+    ]
+  },
+  {
+    "kind": "order recall",
+    "messages": [
+      "I picked peach first.",
+      "Then pear.",
+      "Which fruit was first?",
+      "Which fruit was second?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Peach.",
+      "Pear."
+    ]
+  },
+  {
+    "kind": "order recall",
+    "messages": [
+      "Cherry first.",
+      "Peach next.",
+      "Pick first?",
+      "Pick second?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Cherry.",
+      "Peach."
+    ]
+  },
+  {
+    "kind": "order recall",
+    "messages": [
+      "I picked lime first.",
+      "Then cherry.",
+      "Pick second?",
+      "Pick first?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Cherry.",
+      "Lime."
+    ]
+  },
+  {
+    "kind": "order recall",
+    "messages": [
+      "First: mango.",
+      "Second: cherry.",
+      "Which fruit was first?",
+      "Which fruit was second?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Mango.",
+      "Cherry."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Kai. Bag: red.",
+      "Fruit: grape.",
+      "My name?",
+      "Bag color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Your name is Kai.",
+      "Red."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Jamie. Bag: pink.",
+      "Fruit: mango.",
+      "Which fruit?",
+      "My name?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Mango.",
+      "Your name is Jamie."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Rose. Bag: black.",
+      "Fruit: plum.",
+      "My name?",
+      "Which fruit?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Your name is Rose.",
+      "Plum."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Nina. Bag: yellow.",
+      "Fruit: grape.",
+      "Bag color?",
+      "Which fruit?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Yellow.",
+      "Grape."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Alex. Bag: blue.",
+      "Fruit: apple.",
+      "My name?",
+      "Bag color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Your name is Alex.",
+      "Blue."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Sam. Bag: black.",
+      "Fruit: apple.",
+      "My name?",
+      "Bag color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Your name is Sam.",
+      "Black."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Pat. Bag: orange.",
+      "Fruit: peach.",
+      "My name?",
+      "Which fruit?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Your name is Pat.",
+      "Peach."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Jamie. Bag: yellow.",
+      "Fruit: pear.",
+      "Bag color?",
+      "My name?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Yellow.",
+      "Your name is Jamie."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Rose. Bag: gray.",
+      "Fruit: cherry.",
+      "My name?",
+      "Bag color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Your name is Rose.",
+      "Gray."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Alex. Bag: red.",
+      "Fruit: pear.",
+      "My name?",
+      "Which fruit?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Your name is Alex.",
+      "Pear."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Rose. Bag: yellow.",
+      "Fruit: orange.",
+      "Bag color?",
+      "My name?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Yellow.",
+      "Your name is Rose."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Rose. Bag: yellow.",
+      "Fruit: peach.",
+      "Bag color?",
+      "My name?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Yellow.",
+      "Your name is Rose."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Leo. Bag: yellow.",
+      "Fruit: peach.",
+      "My name?",
+      "Which fruit?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Your name is Leo.",
+      "Peach."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Rose. Bag: gray.",
+      "Fruit: peach.",
+      "Bag color?",
+      "My name?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Gray.",
+      "Your name is Rose."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Max. Bag: gray.",
+      "Fruit: mango.",
+      "My name?",
+      "Which fruit?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Your name is Max.",
+      "Mango."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Pat. Bag: purple.",
+      "Fruit: apple.",
+      "Bag color?",
+      "My name?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Purple.",
+      "Your name is Pat."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Jamie. Bag: blue.",
+      "Fruit: cherry.",
+      "Which fruit?",
+      "My name?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Cherry.",
+      "Your name is Jamie."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Max. Bag: white.",
+      "Fruit: banana.",
+      "My name?",
+      "Bag color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Your name is Max.",
+      "White."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Jamie. Bag: red.",
+      "Fruit: lime.",
+      "Bag color?",
+      "Which fruit?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Red.",
+      "Lime."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Jamie. Bag: green.",
+      "Fruit: plum.",
+      "Which fruit?",
+      "My name?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Plum.",
+      "Your name is Jamie."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Nina. Bag: black.",
+      "Fruit: orange.",
+      "Which fruit?",
+      "Bag color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Orange.",
+      "Black."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Pat. Bag: blue.",
+      "Fruit: banana.",
+      "Bag color?",
+      "Which fruit?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Blue.",
+      "Banana."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Rose. Bag: orange.",
+      "Fruit: mango.",
+      "My name?",
+      "Which fruit?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Your name is Rose.",
+      "Mango."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Kai. Bag: black.",
+      "Fruit: mango.",
+      "Bag color?",
+      "My name?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Black.",
+      "Your name is Kai."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Kai. Bag: blue.",
+      "Fruit: apple.",
+      "Bag color?",
+      "My name?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Blue.",
+      "Your name is Kai."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Pat. Bag: blue.",
+      "Fruit: cherry.",
+      "Which fruit?",
+      "My name?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Cherry.",
+      "Your name is Pat."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Jamie. Bag: green.",
+      "Fruit: pear.",
+      "My name?",
+      "Which fruit?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Your name is Jamie.",
+      "Pear."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Alex. Bag: green.",
+      "Fruit: lime.",
+      "Bag color?",
+      "My name?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Green.",
+      "Your name is Alex."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Pat. Bag: pink.",
+      "Fruit: pear.",
+      "Which fruit?",
+      "My name?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Pear.",
+      "Your name is Pat."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Max. Bag: red.",
+      "Fruit: mango.",
+      "Which fruit?",
+      "Bag color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Mango.",
+      "Red."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Maya. Bag: blue.",
+      "Fruit: lime.",
+      "Bag color?",
+      "My name?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Blue.",
+      "Your name is Maya."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Pat. Bag: black.",
+      "Fruit: plum.",
+      "My name?",
+      "Which fruit?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Your name is Pat.",
+      "Plum."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Jamie. Bag: blue.",
+      "Fruit: lime.",
+      "My name?",
+      "Which fruit?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Your name is Jamie.",
+      "Lime."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Maya. Bag: blue.",
+      "Fruit: grape.",
+      "Which fruit?",
+      "Bag color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Grape.",
+      "Blue."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Leo. Bag: green.",
+      "Fruit: pear.",
+      "My name?",
+      "Bag color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Your name is Leo.",
+      "Green."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Nina. Bag: purple.",
+      "Fruit: apple.",
+      "Bag color?",
+      "Which fruit?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Purple.",
+      "Apple."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Kai. Bag: orange.",
+      "Fruit: apple.",
+      "Bag color?",
+      "Which fruit?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Orange.",
+      "Apple."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Alex. Bag: pink.",
+      "Fruit: plum.",
+      "Bag color?",
+      "My name?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Pink.",
+      "Your name is Alex."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Nina. Bag: pink.",
+      "Fruit: peach.",
+      "Bag color?",
+      "Which fruit?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Pink.",
+      "Peach."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Kai. Bag: purple.",
+      "Fruit: grape.",
+      "Bag color?",
+      "Which fruit?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Purple.",
+      "Grape."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Nina. Bag: gray.",
+      "Fruit: grape.",
+      "Which fruit?",
+      "My name?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Grape.",
+      "Your name is Nina."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Kai. Bag: blue.",
+      "Fruit: lime.",
+      "Bag color?",
+      "My name?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Blue.",
+      "Your name is Kai."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Max. Bag: gray.",
+      "Fruit: lime.",
+      "Which fruit?",
+      "My name?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Lime.",
+      "Your name is Max."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Pat. Bag: orange.",
+      "Fruit: grape.",
+      "Which fruit?",
+      "Bag color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Grape.",
+      "Orange."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Rose. Bag: pink.",
+      "Fruit: lime.",
+      "Which fruit?",
+      "Bag color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Lime.",
+      "Pink."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Alex. Bag: pink.",
+      "Fruit: banana.",
+      "Which fruit?",
+      "Bag color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Banana.",
+      "Pink."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Kai. Bag: orange.",
+      "Fruit: cherry.",
+      "My name?",
+      "Bag color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Your name is Kai.",
+      "Orange."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Max. Bag: orange.",
+      "Fruit: lime.",
+      "My name?",
+      "Which fruit?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Your name is Max.",
+      "Lime."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Kai. Bag: purple.",
+      "Fruit: peach.",
+      "My name?",
+      "Bag color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Your name is Kai.",
+      "Purple."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Max. Bag: pink.",
+      "Fruit: apple.",
+      "Which fruit?",
+      "Bag color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Apple.",
+      "Pink."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Nina. Bag: green.",
+      "Fruit: lime.",
+      "My name?",
+      "Which fruit?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Your name is Nina.",
+      "Lime."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Maya. Bag: red.",
+      "Fruit: mango.",
+      "Which fruit?",
+      "My name?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Mango.",
+      "Your name is Maya."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Rose. Bag: purple.",
+      "Fruit: lime.",
+      "Bag color?",
+      "Which fruit?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Purple.",
+      "Lime."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Alex. Bag: blue.",
+      "Fruit: orange.",
+      "My name?",
+      "Bag color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Your name is Alex.",
+      "Blue."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Leo. Bag: gray.",
+      "Fruit: orange.",
+      "Which fruit?",
+      "Bag color?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Orange.",
+      "Gray."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Maya. Bag: white.",
+      "Fruit: grape.",
+      "Bag color?",
+      "My name?"
+    ],
+    "expected": [
+      null,
+      null,
+      "White.",
+      "Your name is Maya."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Max. Bag: orange.",
+      "Fruit: peach.",
+      "Bag color?",
+      "Which fruit?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Orange.",
+      "Peach."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Jamie. Bag: yellow.",
+      "Fruit: mango.",
+      "Which fruit?",
+      "My name?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Mango.",
+      "Your name is Jamie."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Jamie. Bag: purple.",
+      "Fruit: grape.",
+      "My name?",
+      "Which fruit?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Your name is Jamie.",
+      "Grape."
+    ]
+  },
+  {
+    "kind": "mixed recall",
+    "messages": [
+      "I'm Alex. Bag: green.",
+      "Fruit: orange.",
+      "Which fruit?",
+      "My name?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Orange.",
+      "Your name is Alex."
+    ]
+  }
+]

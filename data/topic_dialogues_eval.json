@@ -1,0 +1,976 @@
+[
+  {
+    "kind": "science",
+    "messages": [
+      "Could you explain gravity?"
+    ],
+    "expected": [
+      "Gravity is the attraction between objects with mass."
+    ]
+  },
+  {
+    "kind": "science",
+    "messages": [
+      "What is friction, exactly?",
+      "An example, please?"
+    ],
+    "expected": [
+      "Friction resists motion between surfaces in contact.",
+      "Friction helps shoes grip the floor."
+    ]
+  },
+  {
+    "kind": "science",
+    "messages": [
+      "Could you explain inertia?"
+    ],
+    "expected": [
+      "Inertia is resistance to a change in motion."
+    ]
+  },
+  {
+    "kind": "science",
+    "messages": [
+      "What is energy, exactly?",
+      "An example, please?"
+    ],
+    "expected": [
+      "Energy is the capacity to do work or cause change.",
+      "A battery stores chemical energy."
+    ]
+  },
+  {
+    "kind": "science",
+    "messages": [
+      "Could you explain kinetic energy?"
+    ],
+    "expected": [
+      "Kinetic energy is the energy of motion."
+    ]
+  },
+  {
+    "kind": "science",
+    "messages": [
+      "What is potential energy, exactly?",
+      "An example, please?"
+    ],
+    "expected": [
+      "Potential energy depends on position or arrangement.",
+      "A raised book stores potential energy."
+    ]
+  },
+  {
+    "kind": "science",
+    "messages": [
+      "Could you explain conduction?"
+    ],
+    "expected": [
+      "Thermal conduction transfers energy through direct contact."
+    ]
+  },
+  {
+    "kind": "science",
+    "messages": [
+      "What is convection, exactly?",
+      "An example, please?"
+    ],
+    "expected": [
+      "Convection transfers heat through the movement of a fluid.",
+      "Warm water rises in a heated pot."
+    ]
+  },
+  {
+    "kind": "science",
+    "messages": [
+      "Could you explain radiation?"
+    ],
+    "expected": [
+      "Thermal radiation transfers energy by electromagnetic waves."
+    ]
+  },
+  {
+    "kind": "science",
+    "messages": [
+      "What is reflection, exactly?",
+      "An example, please?"
+    ],
+    "expected": [
+      "Reflection occurs when a wave bounces off a surface.",
+      "A mirror reflects light."
+    ]
+  },
+  {
+    "kind": "science",
+    "messages": [
+      "Could you explain refraction?"
+    ],
+    "expected": [
+      "Refraction is a change in a wave's direction as its speed changes."
+    ]
+  },
+  {
+    "kind": "science",
+    "messages": [
+      "What is sound, exactly?",
+      "An example, please?"
+    ],
+    "expected": [
+      "Sound is a vibration that travels through a material.",
+      "A vibrating drum moves the air around it."
+    ]
+  },
+  {
+    "kind": "science",
+    "messages": [
+      "Could you explain frequency?"
+    ],
+    "expected": [
+      "Frequency is the number of cycles per unit of time."
+    ]
+  },
+  {
+    "kind": "science",
+    "messages": [
+      "What is density, exactly?",
+      "An example, please?"
+    ],
+    "expected": [
+      "Density is mass per unit volume.",
+      "Iron is denser than wood."
+    ]
+  },
+  {
+    "kind": "science",
+    "messages": [
+      "Could you explain buoyancy?"
+    ],
+    "expected": [
+      "Buoyancy is the upward force a fluid exerts on an object."
+    ]
+  },
+  {
+    "kind": "science",
+    "messages": [
+      "What is evaporation, exactly?",
+      "An example, please?"
+    ],
+    "expected": [
+      "Evaporation is the change from liquid to gas at a surface.",
+      "A puddle shrinks as water evaporates."
+    ]
+  },
+  {
+    "kind": "science",
+    "messages": [
+      "Could you explain condensation?"
+    ],
+    "expected": [
+      "Condensation occurs when a gas changes into a liquid."
+    ]
+  },
+  {
+    "kind": "science",
+    "messages": [
+      "What is melting, exactly?",
+      "An example, please?"
+    ],
+    "expected": [
+      "Melting is the change from a solid to a liquid.",
+      "Ice melts into liquid water."
+    ]
+  },
+  {
+    "kind": "science",
+    "messages": [
+      "Could you explain freezing?"
+    ],
+    "expected": [
+      "Freezing is the change from a liquid to a solid."
+    ]
+  },
+  {
+    "kind": "science",
+    "messages": [
+      "What is an atom, exactly?",
+      "An example, please?"
+    ],
+    "expected": [
+      "An atom is the smallest unit of a chemical element.",
+      "A helium atom contains two protons."
+    ]
+  },
+  {
+    "kind": "science",
+    "messages": [
+      "Could you explain a molecule?"
+    ],
+    "expected": [
+      "A molecule is a group of chemically bonded atoms."
+    ]
+  },
+  {
+    "kind": "science",
+    "messages": [
+      "What is an element, exactly?",
+      "An example, please?"
+    ],
+    "expected": [
+      "An element consists of atoms with the same number of protons.",
+      "Gold is a chemical element."
+    ]
+  },
+  {
+    "kind": "science",
+    "messages": [
+      "Could you explain a compound?"
+    ],
+    "expected": [
+      "A compound contains two or more elements chemically combined."
+    ]
+  },
+  {
+    "kind": "science",
+    "messages": [
+      "What is a mixture, exactly?",
+      "An example, please?"
+    ],
+    "expected": [
+      "A mixture is a physical combination of substances.",
+      "Sand and salt can form a mixture."
+    ]
+  },
+  {
+    "kind": "science",
+    "messages": [
+      "Could you explain a solution?"
+    ],
+    "expected": [
+      "A solution is a mixture that is uniform throughout."
+    ]
+  },
+  {
+    "kind": "science",
+    "messages": [
+      "What is an electric circuit, exactly?",
+      "An example, please?"
+    ],
+    "expected": [
+      "A circuit provides a path for electric current.",
+      "A battery lights a bulb in a closed circuit."
+    ]
+  },
+  {
+    "kind": "science",
+    "messages": [
+      "Could you explain a conductor?"
+    ],
+    "expected": [
+      "An electrical conductor lets charge flow easily."
+    ]
+  },
+  {
+    "kind": "science",
+    "messages": [
+      "What is an insulator, exactly?",
+      "An example, please?"
+    ],
+    "expected": [
+      "An electrical insulator resists the flow of electric charge.",
+      "Plastic can insulate a wire."
+    ]
+  },
+  {
+    "kind": "science",
+    "messages": [
+      "Could you explain a cell?"
+    ],
+    "expected": [
+      "A cell is the basic unit of life."
+    ]
+  },
+  {
+    "kind": "science",
+    "messages": [
+      "What is photosynthesis, exactly?",
+      "An example, please?"
+    ],
+    "expected": [
+      "Photosynthesis uses light energy to make sugars.",
+      "A leaf uses light, water, and carbon dioxide to make sugars."
+    ]
+  },
+  {
+    "kind": "science",
+    "messages": [
+      "Could you explain a producer?"
+    ],
+    "expected": [
+      "A producer makes its own food."
+    ]
+  },
+  {
+    "kind": "science",
+    "messages": [
+      "What is a decomposer, exactly?",
+      "An example, please?"
+    ],
+    "expected": [
+      "A decomposer breaks down dead organic matter.",
+      "Many fungi decompose fallen leaves."
+    ]
+  },
+  {
+    "kind": "science",
+    "messages": [
+      "Could you explain an ecosystem?"
+    ],
+    "expected": [
+      "An ecosystem includes organisms and their physical environment."
+    ]
+  },
+  {
+    "kind": "science",
+    "messages": [
+      "What is a habitat, exactly?",
+      "An example, please?"
+    ],
+    "expected": [
+      "A habitat is the place where an organism lives.",
+      "A pond can be a frog's habitat."
+    ]
+  },
+  {
+    "kind": "science",
+    "messages": [
+      "Could you explain pollination?"
+    ],
+    "expected": [
+      "Pollination transfers pollen to a receptive plant structure."
+    ]
+  },
+  {
+    "kind": "science",
+    "messages": [
+      "What is an orbit, exactly?",
+      "An example, please?"
+    ],
+    "expected": [
+      "An orbit is a path an object follows around another object.",
+      "The Moon orbits Earth."
+    ]
+  },
+  {
+    "kind": "science",
+    "messages": [
+      "Could you explain an eclipse?"
+    ],
+    "expected": [
+      "An eclipse happens when one object blocks light from reaching another."
+    ]
+  },
+  {
+    "kind": "science",
+    "messages": [
+      "What is rotation, exactly?",
+      "An example, please?"
+    ],
+    "expected": [
+      "Rotation is spinning around an axis.",
+      "Earth's rotation causes day and night."
+    ]
+  },
+  {
+    "kind": "science",
+    "messages": [
+      "Could you explain weathering?"
+    ],
+    "expected": [
+      "Weathering breaks down rock in place."
+    ]
+  },
+  {
+    "kind": "science",
+    "messages": [
+      "What is erosion, exactly?",
+      "An example, please?"
+    ],
+    "expected": [
+      "Erosion moves soil or rock from one place to another.",
+      "Flowing water can carry soil downstream."
+    ]
+  },
+  {
+    "kind": "science",
+    "messages": [
+      "Could you explain precipitation?"
+    ],
+    "expected": [
+      "Precipitation is water falling from the atmosphere."
+    ]
+  },
+  {
+    "kind": "science",
+    "messages": [
+      "What is a fossil, exactly?",
+      "An example, please?"
+    ],
+    "expected": [
+      "A fossil is a preserved trace or remnant of ancient life.",
+      "A footprint preserved in rock is a fossil."
+    ]
+  },
+  {
+    "kind": "conversation",
+    "messages": [
+      "How can I sketch more often?",
+      "First step?"
+    ],
+    "expected": [
+      "Try a short sketch each day.",
+      "Draw a cup or a leaf for five minutes."
+    ]
+  },
+  {
+    "kind": "conversation",
+    "messages": [
+      "How can I practice reading?",
+      "First step?"
+    ],
+    "expected": [
+      "Read a little at a time.",
+      "Read one page and summarize it in a sentence."
+    ]
+  },
+  {
+    "kind": "conversation",
+    "messages": [
+      "How can I write a thank-you note?",
+      "First step?"
+    ],
+    "expected": [
+      "Keep it brief and specific.",
+      "Name what they did and why you appreciated it."
+    ]
+  },
+  {
+    "kind": "conversation",
+    "messages": [
+      "How can I organize my desk?",
+      "First step?"
+    ],
+    "expected": [
+      "Sort things into a few groups.",
+      "Put pens and loose paper in separate piles."
+    ]
+  },
+  {
+    "kind": "conversation",
+    "messages": [
+      "How can I plan my week?",
+      "First step?"
+    ],
+    "expected": [
+      "List the things that have a deadline.",
+      "Put the earliest deadline on your calendar first."
+    ]
+  },
+  {
+    "kind": "conversation",
+    "messages": [
+      "How can I learn guitar?",
+      "First step?"
+    ],
+    "expected": [
+      "Practice in short sessions.",
+      "Start with one chord and change to another slowly."
+    ]
+  },
+  {
+    "kind": "conversation",
+    "messages": [
+      "How can I grow herbs?",
+      "First step?"
+    ],
+    "expected": [
+      "Start with one pot and a simple routine.",
+      "Try basil in a sunny spot."
+    ]
+  },
+  {
+    "kind": "conversation",
+    "messages": [
+      "How can I plan a picnic?",
+      "First step?"
+    ],
+    "expected": [
+      "Choose a place and make a short list.",
+      "Pick a park and list what each person will bring."
+    ]
+  },
+  {
+    "kind": "conversation",
+    "messages": [
+      "How can I learn a poem?",
+      "First step?"
+    ],
+    "expected": [
+      "Break it into short sections.",
+      "Read the first two lines aloud and repeat them."
+    ]
+  },
+  {
+    "kind": "conversation",
+    "messages": [
+      "How can I tidy my room?",
+      "First step?"
+    ],
+    "expected": [
+      "Pick one small area to finish.",
+      "Clear one shelf and put each item back where it belongs."
+    ]
+  },
+  {
+    "kind": "conversation",
+    "messages": [
+      "How can I make a shopping list?",
+      "First step?"
+    ],
+    "expected": [
+      "Group items by type.",
+      "Write fruit, bread, and drinks in separate groups."
+    ]
+  },
+  {
+    "kind": "conversation",
+    "messages": [
+      "How can I prepare a short talk?",
+      "First step?"
+    ],
+    "expected": [
+      "Choose one clear point.",
+      "Write one sentence that states your main idea."
+    ]
+  },
+  {
+    "kind": "conversation",
+    "messages": [
+      "How can I build a new habit?",
+      "First step?"
+    ],
+    "expected": [
+      "Start with a small action you can repeat.",
+      "Choose a two-minute task and set a regular time."
+    ]
+  },
+  {
+    "kind": "conversation",
+    "messages": [
+      "How can I learn basic coding?",
+      "First step?"
+    ],
+    "expected": [
+      "Start with a tiny program.",
+      "Write a program that prints your name."
+    ]
+  },
+  {
+    "kind": "conversation",
+    "messages": [
+      "How can I write a story?",
+      "First step?"
+    ],
+    "expected": [
+      "Start with a character and a goal.",
+      "Give the character one thing they want today."
+    ]
+  },
+  {
+    "kind": "conversation",
+    "messages": [
+      "How can I pick a weekend project?",
+      "First step?"
+    ],
+    "expected": [
+      "Choose something you can finish in one session.",
+      "Make a bookmark or draw a small poster."
+    ]
+  },
+  {
+    "kind": "conversation",
+    "messages": [
+      "Emma here. I enjoy drawing.",
+      "My plan is on Friday.",
+      "What do I enjoy?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Your hobby is drawing."
+    ]
+  },
+  {
+    "kind": "conversation",
+    "messages": [
+      "Noah here. I enjoy running.",
+      "My plan is on Tuesday.",
+      "What day did I say?"
+    ],
+    "expected": [
+      null,
+      null,
+      "The visit is on Tuesday."
+    ]
+  },
+  {
+    "kind": "conversation",
+    "messages": [
+      "Mia here. I enjoy reading.",
+      "My plan is on Wednesday.",
+      "What do I enjoy?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Your hobby is reading."
+    ]
+  },
+  {
+    "kind": "conversation",
+    "messages": [
+      "Liam here. I enjoy swimming.",
+      "My plan is on Monday.",
+      "What day did I say?"
+    ],
+    "expected": [
+      null,
+      null,
+      "The visit is on Monday."
+    ]
+  },
+  {
+    "kind": "conversation",
+    "messages": [
+      "Zoe here. I enjoy music.",
+      "My plan is on Sunday.",
+      "What do I enjoy?"
+    ],
+    "expected": [
+      null,
+      null,
+      "Your hobby is music."
+    ]
+  },
+  {
+    "kind": "conversation",
+    "messages": [
+      "Ava here. I enjoy chess.",
+      "My plan is on Thursday.",
+      "What day did I say?"
+    ],
+    "expected": [
+      null,
+      null,
+      "The visit is on Thursday."
+    ]
+  },
+  {
+    "kind": "math",
+    "messages": [
+      "Can you define an even number?"
+    ],
+    "expected": [
+      "An even number is divisible by two."
+    ]
+  },
+  {
+    "kind": "math",
+    "messages": [
+      "Can you define a prime number?",
+      "Could you illustrate that with an example?"
+    ],
+    "expected": [
+      "A prime number has exactly two positive divisors.",
+      "Seven is prime because its only positive divisors are one and seven."
+    ]
+  },
+  {
+    "kind": "math",
+    "messages": [
+      "Can you define a fraction?"
+    ],
+    "expected": [
+      "A fraction represents a numerator divided by a denominator."
+    ]
+  },
+  {
+    "kind": "math",
+    "messages": [
+      "Can you define a percentage?",
+      "Could you illustrate that with an example?"
+    ],
+    "expected": [
+      "A percentage expresses an amount per hundred.",
+      "Twenty-five percent is one quarter."
+    ]
+  },
+  {
+    "kind": "math",
+    "messages": [
+      "Can you define the mean?"
+    ],
+    "expected": [
+      "The mean is the sum of the values divided by their count."
+    ]
+  },
+  {
+    "kind": "math",
+    "messages": [
+      "Can you define the median?",
+      "Could you illustrate that with an example?"
+    ],
+    "expected": [
+      "The median is the middle value after sorting.",
+      "The median of two, four, and nine is four."
+    ]
+  },
+  {
+    "kind": "math",
+    "messages": [
+      "Can you define perimeter?"
+    ],
+    "expected": [
+      "Perimeter is the distance around a shape."
+    ]
+  },
+  {
+    "kind": "math",
+    "messages": [
+      "Can you define area?",
+      "Could you illustrate that with an example?"
+    ],
+    "expected": [
+      "Area measures the space inside a flat shape.",
+      "A three-by-four rectangle has area twelve square units."
+    ]
+  },
+  {
+    "kind": "math",
+    "messages": [
+      "Can you define a right angle?"
+    ],
+    "expected": [
+      "A right angle measures ninety degrees."
+    ]
+  },
+  {
+    "kind": "math",
+    "messages": [
+      "Can you define a ratio?",
+      "Could you illustrate that with an example?"
+    ],
+    "expected": [
+      "A ratio compares two quantities.",
+      "Two red beads to three blue beads gives a ratio of two to three."
+    ]
+  },
+  {
+    "kind": "math",
+    "messages": [
+      "There are 3 bags with 8 shells in each. How many shells are there?"
+    ],
+    "expected": [
+      "24"
+    ]
+  },
+  {
+    "kind": "math",
+    "messages": [
+      "I have 3 pencils and find 8 more. How many pencils now?",
+      "I lose 8 pencils. How many are left?"
+    ],
+    "expected": [
+      "11",
+      "3"
+    ]
+  },
+  {
+    "kind": "math",
+    "messages": [
+      "There are 6 bags with 7 shells in each. How many shells are there?"
+    ],
+    "expected": [
+      "42"
+    ]
+  },
+  {
+    "kind": "math",
+    "messages": [
+      "I have 6 pencils and find 7 more. How many pencils now?",
+      "I lose 7 pencils. How many are left?"
+    ],
+    "expected": [
+      "13",
+      "6"
+    ]
+  },
+  {
+    "kind": "math",
+    "messages": [
+      "There are 9 bags with 4 shells in each. How many shells are there?"
+    ],
+    "expected": [
+      "36"
+    ]
+  },
+  {
+    "kind": "math",
+    "messages": [
+      "I have 9 pencils and find 4 more. How many pencils now?",
+      "I lose 4 pencils. How many are left?"
+    ],
+    "expected": [
+      "13",
+      "9"
+    ]
+  },
+  {
+    "kind": "math",
+    "messages": [
+      "There are 2 bags with 5 shells in each. How many shells are there?"
+    ],
+    "expected": [
+      "10"
+    ]
+  },
+  {
+    "kind": "math",
+    "messages": [
+      "I have 2 pencils and find 5 more. How many pencils now?",
+      "I lose 5 pencils. How many are left?"
+    ],
+    "expected": [
+      "7",
+      "2"
+    ]
+  },
+  {
+    "kind": "math",
+    "messages": [
+      "There are 7 bags with 3 shells in each. How many shells are there?"
+    ],
+    "expected": [
+      "21"
+    ]
+  },
+  {
+    "kind": "math",
+    "messages": [
+      "I have 7 pencils and find 3 more. How many pencils now?",
+      "I lose 3 pencils. How many are left?"
+    ],
+    "expected": [
+      "10",
+      "7"
+    ]
+  },
+  {
+    "kind": "math",
+    "messages": [
+      "There are 10 bags with 4 shells in each. How many shells are there?"
+    ],
+    "expected": [
+      "40"
+    ]
+  },
+  {
+    "kind": "math",
+    "messages": [
+      "I have 10 pencils and find 4 more. How many pencils now?",
+      "I lose 4 pencils. How many are left?"
+    ],
+    "expected": [
+      "14",
+      "10"
+    ]
+  },
+  {
+    "kind": "math",
+    "messages": [
+      "There are 8 bags with 6 shells in each. How many shells are there?"
+    ],
+    "expected": [
+      "48"
+    ]
+  },
+  {
+    "kind": "math",
+    "messages": [
+      "I have 8 pencils and find 6 more. How many pencils now?",
+      "I lose 6 pencils. How many are left?"
+    ],
+    "expected": [
+      "14",
+      "8"
+    ]
+  },
+  {
+    "kind": "math",
+    "messages": [
+      "There are 5 bags with 9 shells in each. How many shells are there?"
+    ],
+    "expected": [
+      "45"
+    ]
+  },
+  {
+    "kind": "math",
+    "messages": [
+      "I have 5 pencils and find 9 more. How many pencils now?",
+      "I lose 9 pencils. How many are left?"
+    ],
+    "expected": [
+      "14",
+      "5"
+    ]
+  },
+  {
+    "kind": "math",
+    "messages": [
+      "There are 11 bags with 3 shells in each. How many shells are there?"
+    ],
+    "expected": [
+      "33"
+    ]
+  },
+  {
+    "kind": "math",
+    "messages": [
+      "I have 11 pencils and find 3 more. How many pencils now?",
+      "I lose 3 pencils. How many are left?"
+    ],
+    "expected": [
+      "14",
+      "11"
+    ]
+  },
+  {
+    "kind": "math",
+    "messages": [
+      "There are 4 bags with 7 shells in each. How many shells are there?"
+    ],
+    "expected": [
+      "28"
+    ]
+  },
+  {
+    "kind": "math",
+    "messages": [
+      "I have 4 pencils and find 7 more. How many pencils now?",
+      "I lose 7 pencils. How many are left?"
+    ],
+    "expected": [
+      "11",
+      "4"
+    ]
+  }
+]

@@ -1,0 +1,434 @@
+[
+  {
+    "kind": "arithmetic",
+    "messages": [
+      "Calculate 2 + 2."
+    ],
+    "expected": [
+      "4"
+    ]
+  },
+  {
+    "kind": "arithmetic",
+    "messages": [
+      "Compute 3 plus 4"
+    ],
+    "expected": [
+      "7"
+    ]
+  },
+  {
+    "kind": "arithmetic",
+    "messages": [
+      "Calculate 0 + 8."
+    ],
+    "expected": [
+      "8"
+    ]
+  },
+  {
+    "kind": "arithmetic",
+    "messages": [
+      "Compute 5 plus 6"
+    ],
+    "expected": [
+      "11"
+    ]
+  },
+  {
+    "kind": "arithmetic",
+    "messages": [
+      "Calculate 7 + 8."
+    ],
+    "expected": [
+      "15"
+    ]
+  },
+  {
+    "kind": "arithmetic",
+    "messages": [
+      "Compute 9 plus 9"
+    ],
+    "expected": [
+      "18"
+    ]
+  },
+  {
+    "kind": "arithmetic",
+    "messages": [
+      "Calculate 1 + 9."
+    ],
+    "expected": [
+      "10"
+    ]
+  },
+  {
+    "kind": "arithmetic",
+    "messages": [
+      "Compute 8 plus 4"
+    ],
+    "expected": [
+      "12"
+    ]
+  },
+  {
+    "kind": "arithmetic",
+    "messages": [
+      "Calculate 12 + 3."
+    ],
+    "expected": [
+      "15"
+    ]
+  },
+  {
+    "kind": "arithmetic",
+    "messages": [
+      "Compute 17 plus 2"
+    ],
+    "expected": [
+      "19"
+    ]
+  },
+  {
+    "kind": "arithmetic",
+    "messages": [
+      "Calculate 9 - 4."
+    ],
+    "expected": [
+      "5"
+    ]
+  },
+  {
+    "kind": "arithmetic",
+    "messages": [
+      "Compute 6 minus 6"
+    ],
+    "expected": [
+      "0"
+    ]
+  },
+  {
+    "kind": "arithmetic",
+    "messages": [
+      "Calculate 3 - 2."
+    ],
+    "expected": [
+      "1"
+    ]
+  },
+  {
+    "kind": "arithmetic",
+    "messages": [
+      "Compute 8 minus 3"
+    ],
+    "expected": [
+      "5"
+    ]
+  },
+  {
+    "kind": "arithmetic",
+    "messages": [
+      "Calculate 7 - 0."
+    ],
+    "expected": [
+      "7"
+    ]
+  },
+  {
+    "kind": "arithmetic",
+    "messages": [
+      "Compute 5 minus 4"
+    ],
+    "expected": [
+      "1"
+    ]
+  },
+  {
+    "kind": "arithmetic",
+    "messages": [
+      "Calculate 2 * 3."
+    ],
+    "expected": [
+      "6"
+    ]
+  },
+  {
+    "kind": "arithmetic",
+    "messages": [
+      "Compute 4 times 5"
+    ],
+    "expected": [
+      "20"
+    ]
+  },
+  {
+    "kind": "arithmetic",
+    "messages": [
+      "Calculate 6 * 7."
+    ],
+    "expected": [
+      "42"
+    ]
+  },
+  {
+    "kind": "arithmetic",
+    "messages": [
+      "Compute 7 times 8"
+    ],
+    "expected": [
+      "56"
+    ]
+  },
+  {
+    "kind": "arithmetic",
+    "messages": [
+      "Calculate 9 * 2."
+    ],
+    "expected": [
+      "18"
+    ]
+  },
+  {
+    "kind": "arithmetic",
+    "messages": [
+      "Compute 0 times 9"
+    ],
+    "expected": [
+      "0"
+    ]
+  },
+  {
+    "kind": "arithmetic",
+    "messages": [
+      "Calculate 12 / 3."
+    ],
+    "expected": [
+      "4"
+    ]
+  },
+  {
+    "kind": "arithmetic",
+    "messages": [
+      "Compute 18 divided by 6"
+    ],
+    "expected": [
+      "3"
+    ]
+  },
+  {
+    "kind": "arithmetic",
+    "messages": [
+      "Calculate 24 / 8."
+    ],
+    "expected": [
+      "3"
+    ]
+  },
+  {
+    "kind": "arithmetic",
+    "messages": [
+      "Compute 15 divided by 5"
+    ],
+    "expected": [
+      "3"
+    ]
+  },
+  {
+    "kind": "math follow-up",
+    "messages": [
+      "What is 2+3?",
+      "Add 2 to that."
+    ],
+    "expected": [
+      "5",
+      "7"
+    ]
+  },
+  {
+    "kind": "math follow-up",
+    "messages": [
+      "What is 4+5?",
+      "Add 1 to that."
+    ],
+    "expected": [
+      "9",
+      "10"
+    ]
+  },
+  {
+    "kind": "math follow-up",
+    "messages": [
+      "What is 5+2?",
+      "Add 3 to that."
+    ],
+    "expected": [
+      "7",
+      "10"
+    ]
+  },
+  {
+    "kind": "math follow-up",
+    "messages": [
+      "What is 7+4?",
+      "Add 2 to that."
+    ],
+    "expected": [
+      "11",
+      "13"
+    ]
+  },
+  {
+    "kind": "math follow-up",
+    "messages": [
+      "What is 6+6?",
+      "Add 4 to that."
+    ],
+    "expected": [
+      "12",
+      "16"
+    ]
+  },
+  {
+    "kind": "math follow-up",
+    "messages": [
+      "What is 3+8?",
+      "Add 4 to that."
+    ],
+    "expected": [
+      "11",
+      "15"
+    ]
+  },
+  {
+    "kind": "conversation follow-up",
+    "messages": [
+      "My favorite color is red.",
+      "Which color did I pick?"
+    ],
+    "expected": [
+      null,
+      "You picked red."
+    ]
+  },
+  {
+    "kind": "conversation follow-up",
+    "messages": [
+      "I chose a apple.",
+      "What fruit did I choose?"
+    ],
+    "expected": [
+      null,
+      "You chose apple."
+    ]
+  },
+  {
+    "kind": "conversation follow-up",
+    "messages": [
+      "My name is Alex.",
+      "Do you remember my name?"
+    ],
+    "expected": [
+      null,
+      "Your name is Alex."
+    ]
+  },
+  {
+    "kind": "conversation follow-up",
+    "messages": [
+      "My favorite color is blue.",
+      "Which color did I pick?"
+    ],
+    "expected": [
+      null,
+      "You picked blue."
+    ]
+  },
+  {
+    "kind": "conversation follow-up",
+    "messages": [
+      "I chose a banana.",
+      "What fruit did I choose?"
+    ],
+    "expected": [
+      null,
+      "You chose banana."
+    ]
+  },
+  {
+    "kind": "conversation follow-up",
+    "messages": [
+      "My name is Sam.",
+      "Do you remember my name?"
+    ],
+    "expected": [
+      null,
+      "Your name is Sam."
+    ]
+  },
+  {
+    "kind": "conversation follow-up",
+    "messages": [
+      "My favorite color is green.",
+      "Which color did I pick?"
+    ],
+    "expected": [
+      null,
+      "You picked green."
+    ]
+  },
+  {
+    "kind": "conversation follow-up",
+    "messages": [
+      "I chose a pear.",
+      "What fruit did I choose?"
+    ],
+    "expected": [
+      null,
+      "You chose pear."
+    ]
+  },
+  {
+    "kind": "conversation follow-up",
+    "messages": [
+      "My name is Maya.",
+      "Do you remember my name?"
+    ],
+    "expected": [
+      null,
+      "Your name is Maya."
+    ]
+  },
+  {
+    "kind": "conversation follow-up",
+    "messages": [
+      "My favorite color is yellow.",
+      "Which color did I pick?"
+    ],
+    "expected": [
+      null,
+      "You picked yellow."
+    ]
+  },
+  {
+    "kind": "conversation follow-up",
+    "messages": [
+      "I chose a orange.",
+      "What fruit did I choose?"
+    ],
+    "expected": [
+      null,
+      "You chose orange."
+    ]
+  },
+  {
+    "kind": "conversation follow-up",
+    "messages": [
+      "My name is Leo.",
+      "Do you remember my name?"
+    ],
+    "expected": [
+      null,
+      "Your name is Leo."
+    ]
+  }
+]
